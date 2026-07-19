@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DARTFEST — Turnuva Yönetim Paneli</title>
+<style>
+  :root{
+    --bg:#100e0c;
+    --surface:#1b1815;
+    --surface-2:#241f1a;
+    --line:#372f27;
+    --cream:#f2ece0;
+    --muted:#a89c8a;
+    --red:#c8203c;
+    --red-dim:#7a1626;
+    --green:#1f7a4d;
+    --green-dim:#12432b;
+    --gold:#d4a24c;
+    --mono:'JetBrains Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--cream);font-family:'Segoe UI',Arial,sans-serif;}
+  h1,h2,h3,h4{font-family:'Oswald','Arial Narrow',sans-serif;letter-spacing:.03em;text-transform:uppercase;margin:0 0 .4em 0;}
+  ::selection{background:var(--red);color:#fff;}
+
+  .hero{
+    position:relative;padding:38px 28px 26px;
+    background:radial-gradient(circle at 92% -20%, rgba(200,32,60,.35), transparent 55%), radial-gradient(circle at 8% 120%, rgba(31,122,77,.28), transparent 55%), var(--surface);
+    border-bottom:3px solid var(--red);overflow:hidden;
+  }
+  .hero .dartboard{position:absolute;right:-40px;top:-40px;width:220px;height:220px;opacity:.14;}
+  .hero h1{font-size:2.1rem;color:#fff;display:flex;align-items:center;gap:14px;}
+  .hero h1 .ring{width:38px;height:38px;border-radius:50%;background:repeating-conic-gradient(var(--red) 0 30deg, var(--green) 30deg 60deg);border:2px solid var(--gold);flex:none;}
+  .hero p{color:var(--muted);margin:0;font-size:.95rem;max-width:640px}
+
+  nav{display:flex;flex-wrap:wrap;gap:2px;background:var(--surface-2);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;}
+  nav button{appearance:none;border:none;background:transparent;color:var(--muted);padding:14px 18px;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;border-bottom:3px solid transparent;transition:.15s;}
+  nav button:hover{color:var(--cream);background:rgba(255,255,255,.03);}
+  nav button.active{color:#fff;border-bottom-color:var(--red);background:rgba(200,32,60,.08);}
+
+  main{max-width:1340px;margin:0 auto;padding:28px 22px 80px;}
+  .panel{display:none;animation:fade .25s ease;}
+  .panel.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:20px;}
+  .card h2{font-size:1.05rem;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px;}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;}
+  .field{display:flex;flex-direction:column;gap:5px;min-width:140px;}
+  .field label{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);}
+  input,select,textarea{background:var(--surface-2);border:1px solid var(--line);color:var(--cream);padding:9px 11px;border-radius:6px;font-size:.92rem;font-family:inherit;}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:1px;}
+  
+  button.btn{background:var(--red);color:#fff;border:none;padding:10px 18px;border-radius:6px;font-weight:700;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:.15s;}
+  button.btn:hover{background:#e02e4a;}
+  button.btn.secondary{background:var(--surface-2);border:1px solid var(--line);color:var(--cream);}
+  button.btn.secondary:hover{border-color:var(--gold);color:var(--gold);}
+  button.btn.green{background:var(--green);}
+  button.btn.green:hover{background:#279a61;}
+  button.btn.small{padding:6px 10px;font-size:.7rem;}
+
+  table{width:100%;border-collapse:collapse;font-size:.88rem;}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;}
+  th{color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;font-weight:700;}
+  .num{font-family:var(--mono);text-align:center;}
+
+  .grid-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
+  .group-card{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+  .group-card h3{font-size:.85rem;color:var(--green);margin-bottom:8px;display:flex;justify-content:space-between}
+  .group-card ol{margin:0;padding-left:20px;font-size:.85rem;color:var(--cream);}
+
+  .match-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:16px;}
+  .match-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.75rem;color:var(--muted);text-transform:uppercase;}
+  .match-players{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;}
+  
+  .leg-table{margin-top:6px;width:100%;}
+  .leg-table th,.leg-table td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:middle;}
+  .leg-table input.legnum{width:100%;text-align:center;padding:6px 4px;}
+
+  .bracket{display:flex;gap:34px;overflow-x:auto;padding-bottom:20px;}
+  .round-col{display:flex;flex-direction:column;justify-content:space-around;min-width:260px;gap:14px;}
+  .round-col h4{font-size:.72rem;color:var(--gold);text-transform:uppercase;text-align:center;letter-spacing:#.06em;}
+  .bmatch{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:.8rem;}
+  .bmatch .bp{display:flex;justify-content:space-between;align-items:center;padding:6px 4px;border-radius:4px;margin-bottom:2px;}
+  .bmatch .bp.winner{color:var(--green);font-weight:700;background:rgba(31,122,77,.12);}
+  .bmatch .bp input{width:45px;padding:2px 4px;text-align:center;font-size:0.8rem;}
+
+  .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:6px;}
+  .flow .step{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px;}
+  .flow .step .n{color:var(--red);font-family:var(--mono);font-size:1.3rem;font-weight:700;}
+  .flow .step h4{font-size:.85rem;margin:6px 0 4px;color:var(--cream);}
+  .flow .step p{font-size:.78rem;color:var(--muted);margin:0;}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center;}
+  .note{color:var(--muted);font-size:.8rem;line-height:1.5;}
+  textarea{width:100%;min-height:110px;}
+
+  .referee-sheet{background:#fff;color:#111;border-radius:6px;padding:18px;margin-bottom:14px;font-family:Arial,sans-serif;}
+  .referee-sheet h4{color:#111;border-bottom:2px solid #c8203c;padding-bottom:6px;margin:0 0 10px 0;}
+  .referee-sheet table{font-size:.85rem;}
+  .referee-sheet th,.referee-sheet td{border-bottom:1px solid #ccc;color:#111;padding:6px 8px;}
+  
+  .starter-dot { display: inline-block; width: 8px; height: 8px; background: var(--gold); border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="dartboard" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#c8203c"/><circle cx="50" cy="50" r="38" fill="#1f7a4d"/><circle cx="50" cy="50" r="26" fill="#c8203c"/><circle cx="50" cy="50" r="14" fill="#1f7a4d"/><circle cx="50" cy="50" r="4" fill="#d4a24c"/></svg>
+  <h1><span class="ring"></span> DARTFEST — Turnuva Yönetim Paneli</h1>
+  <p>Grup Aşaması · Ön Eleme Çapraz Eşleşmesi · Son 64 Pro Eliminasyon @ Levent</p>
+</header>
+
+<nav id="nav"></nav>
+
+<main>
+  <!-- ================= ANA SAYFA ================= -->
+  <section class="panel" data-panel="ana">
+    <div class="card">
+      <h2>Turnuva Akış Diyagramı</h2>
+      <div class="flow">
+        <div class="step"><div class="n">1</div><h4>Kayıt & Gruplar</h4><p>Oyuncuları ekleyin ve grup maçlarını tamamlayın.</p></div>
+        <div class="step"><div class="n">2</div><h4>Genel Sıralama</h4><p>Grup performanslarına göre oluşan genel listeyi inceleyin.</p></div>
+        <div class="step"><div class="n">3</div><h4>Ön Eleme</h4><p>Sınırda kalan oyuncular için tek maçlık eliminasyon hattı.</p></div>
+        <div class="step"><div class="n">4</div><h4>Son 64</h4><p>Doğrudan gelenler ve ön eleme kazananları ile dev final tablosu.</p></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Durum Özeti</h2>
+      <div id="anaOzet" class="flow"></div>
+    </div>
+    <div class="card">
+      <h2>Veri Yönetimi</h2>
+      <div class="toolbar">
+        <button class="btn secondary" onclick="exportData()">⬇ JSON Dışa Aktar</button>
+        <button class="btn secondary" onclick="document.getElementById('importFile').click()">⬆ JSON İçe Aktar</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)">
+        <button class="btn secondary" onclick="loadDemoData()">🎯 Örnek Büyük Veri Yükle</button>
+        <button class="btn secondary" onclick="if(confirm('Tüm veriler silinsin mi?'))resetAll()">🗑 Sıfırla</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KATILIMCILAR ================= -->
+  <section class="panel" data-panel="katilim">
+    <div class="card">
+      <h2>Oyuncu Kaydı</h2>
+      <div class="row">
+        <div class="field" style="flex:2;min-width:220px">
+          <label>Oyuncu Adı</label>
+          <input id="newPlayerName" placeholder="Örn: Ahmet Yılmaz - ANK" onkeydown="if(event.key==='Enter')addPlayer()">
+        </div>
+        <button class="btn" onclick="addPlayer()">+ Ekle</button>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <div class="field"><label>Başlangıç Saati</label><input id="startTime" type="time" value="10:00" onchange="updateTimeSettings()"></div>
+        <div class="field"><label>Maç Süresi (Dk)</label><input id="matchDuration" type="number" value="20" onchange="updateTimeSettings()"></div>
+        <div class="field"><label>Board Sayısı</label><input id="boardCount" type="number" value="8" onchange="updateBoardCount(this.value)"></div>
+        <div class="field">
+          <label>Maç Formatı</label>
+          <select id="legFormat" onchange="updateLegFormat(this.value)">
+            <option value="1">BO1</option><option value="3" selected>BO3</option><option value="5">BO5</option><option value="7">BO7</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Grup Boyutu</label>
+          <select id="groupSize" onchange="updateGroupSize(this.value)">
+            <option value="4" selected>4'lü</option><option value="5">5'li</option><option value="6">6'lı</option>
+          </select>
+        </div>
+        <div class="field" style="flex:1;min-width:200px;"><label>Toplu Liste (Satır satır)</label><textarea id="bulkNames"></textarea></div>
+        <button class="btn secondary" onclick="bulkAddPlayers()">Listeyi Ekle</button>
+      </div>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h2 style="border:none;margin:0">Kayıtlılar</h2><div id="katilimSayilar" class="note"></div></div>
+      <table>
+        <thead><tr><th>#</th><th>Oyuncu Adı</th><th>İşlem</th></tr></thead>
+        <tbody id="playerTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= GRUPLAR ================= -->
+  <section class="panel" data-panel="gruplar">
+    <div class="card">
+      <div class="toolbar">
+        <label style="display:flex; align-items:center; gap:6px; cursor:pointer; font-size:.82rem; user-select:none; color:var(--muted);">
+          <input type="checkbox" id="btnLockCheckbox" onchange="toggleGroupButtonLock()"> 🔓 Kilidi Kaldır
+        </label>
+        <button class="btn" id="generateGroupsBtn" onclick="handleGenerateGroups()" disabled style="opacity:0.5; cursor:not-allowed;">Grupları Oluştur</button>
+      </div>
+      <div id="groupsGrid" class="grid-groups"></div>
+    </div>
+  </section>
+
+  <!-- ================= GRUP MAÇLARI ================= -->
+  <section class="panel" data-panel="maclar"><div class="card"><div class="row" style="margin-bottom:12px;"><div class="field"><label>Grup Seç</label><select id="groupFilter" onchange="renderMatches()"></select></div></div><div id="matchesContainer"></div></div></section>
+
+  <!-- ================= PUAN DURUMU ================= -->
+  <section class="panel" data-panel="puan"><div class="card"><h2>Grup İçi Puan Durumu</h2><div id="standingsContainer"></div></div></section>
+
+  <!-- ================= GENEL SIRALAMA ================= -->
+  <section class="panel" data-panel="genel"><div class="card"><h2>Genel Sıralama (Tüm Turnuva)</h2><div id="genelSiralamaContainer"></div></div></section>
+
+  <!-- ================= ÖN ELEME AŞAMASI ================= -->
+  <section class="panel" data-panel="oneleme">
+    <div class="card">
+      <h2>Ön Eleme Parametreleri</h2>
+      <div class="row">
+        <div class="field"><label>Direkt Son 64'e Giden Oyuncu Sayısı</label><input id="directQuota" type="number" value="40"></div>
+        <div class="field"><label>Ön Eleme Oynayacak Oyuncu Sayısı</label><input id="preQuota" type="number" value="48"></div>
+        <button class="btn green" onclick="initPreEliminationChart()">Ön Eleme Tablosunu Oluştur</button>
+      </div>
+      <p class="note" style="margin-top:10px;">* Genel sıralamadaki yerleşime göre en iyi ve en kötü oyuncular çapraz eşleştirilir ($1 \leftrightarrow 48$, $2 \leftrightarrow 47$ vb.). Burada sadece skor girilir.</p>
+    </div>
+    <div class="card" id="preBracketCard" style="display:none;">
+      <h2>Ön Eleme Eşleşmeleri Grafiği</h2>
+      <div class="bracket" id="preBracketContainer"></div>
+    </div>
+  </section>
+
+  <!-- ================= SON 64 ELİMİNASYON ================= -->
+  <section class="panel" data-panel="eleme">
+    <div class="card">
+      <h2>Son 64 Ana Tablo Kontrolü</h2>
+      <button class="btn green" onclick="initMain64Chart()">Son 64 Ana Tabloyu Tetikle / Güncelle</button>
+      <p class="note" style="margin-top:8px;">* Direkt gelenler ve Ön Eleme kazananları kendi aralarında <b>puan sırasına göre tekrar dizilerek</b> çapraz ($1 \leftrightarrow 64$, $2 \leftrightarrow 63$) biçimde eşleşir.</p>
+    </div>
+    <div class="card" id="bracketCard" style="display:none;">
+      <h2>Son 64 Ana Eliminasyon Tablosu</h2>
+      <div class="bracket" id="bracketContainer"></div>
+    </div>
+  </section>
+
+  <!-- ================= BOARD - MAÇ SAATİ (ESKİ HAKEM KAĞIDI) ================= -->
+  <section class="panel" data-panel="hakem"><div class="card"><div class="row"><div class="field"><label>Aşama</label><select id="hakemStage" onchange="renderReferee()"><option value="grup">Grup Maçları</option></select></div></div></div><div id="refereeContainer"></div></section>
+</main>
+
+<script>
+const channel = new BroadcastChannel('dartfest_live_channel');
+
+// Sekme ismi istek doğrultusunda "Board - Maç Saati" yapıldı
+const PANELS = [
+  {id:'ana', label:'Ana Sayfa'}, {id:'katilim', label:'Katılımcılar'}, {id:'gruplar', label:'Gruplar'},
+  {id:'maclar', label:'Grup Maçları'}, {id:'puan', label:'Puan Sıralaması'}, {id:'genel', label:'Genel Sıralama'},
+  {id:'oneleme', label:'Ön Eleme'}, {id:'eleme', label:'Son 64 Eliminasyon'}, {id:'hakem', label:'Board - Maç Saati'}
+];
+
+let state = { 
+  players: [], boardCount: 8, legFormat: 3, groupSize: 4, startTime: "10:00", matchDuration: 20, 
+  groups: null, matches: null, preBracket: null, main64Bracket: null 
+};
+let currentPanel = 'ana';
+
+function buildNav(){
+  const nav = document.getElementById('nav'); nav.innerHTML = '';
+  PANELS.forEach(p=>{
+    const b = document.createElement('button'); b.textContent = p.label; b.onclick = ()=>switchPanel(p.id); b.dataset.id = p.id; nav.appendChild(b);
+  });
+}
+function switchPanel(id){
+  currentPanel = id;
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active', b.dataset.id===id));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active', p.dataset.panel===id));
+  render();
+}
+
+function addPlayer(){
+  const input = document.getElementById('newPlayerName'); const name = input.value.trim(); if(!name) return;
+  state.players.push({id: state.players.length ? Math.max(...state.players.map(p=>p.id))+1 : 1, name});
+  input.value=''; render();
+}
+function bulkAddPlayers(){
+  const box = document.getElementById('bulkNames'); const names = box.value.split('\n').map(s=>s.trim()).filter(Boolean);
+  names.forEach(name => state.players.push({id: state.players.length ? Math.max(...state.players.map(p=>p.id))+1 : 1, name}));
+  box.value=''; render();
+}
+function removePlayer(id){ state.players = state.players.filter(p=>p.id!==id); render(); }
+function renamePlayer(id, newName){ const p = state.players.find(p=>p.id===id); if(p) p.name = newName; render(); }
+
+function updateTimeSettings(){
+  state.startTime = document.getElementById('startTime').value || "10:00";
+  state.matchDuration = parseInt(document.getElementById('matchDuration').value) || 20;
+  calculateMatchTimes(); render();
+}
+function updateBoardCount(val){ state.boardCount = Math.max(1, parseInt(val)||1); reassignAllBoards(); }
+function updateGroupSize(val){ state.groupSize = parseInt(val)||4; }
+function updateLegFormat(val){ state.legFormat = parseInt(val)||3; resizeAllMatchLegs(); }
+
+function resizeAllMatchLegs(){
+  const n = state.legFormat;
+  if(state.matches) state.matches.flat().forEach(m=> { while(m.legs.length < n) m.legs.push({d1:'',r1:'',d2:'',r2:''}); m.legs = m.legs.slice(0,n); });
+  render();
+}
+
+function toggleGroupButtonLock() {
+  const checkbox = document.getElementById('btnLockCheckbox');
+  const btn = document.getElementById('generateGroupsBtn');
+  btn.disabled = !checkbox.checked;
+  btn.style.opacity = checkbox.checked ? "1" : "0.5";
+  btn.style.cursor = checkbox.checked ? "pointer" : "not-allowed";
+}
+function handleGenerateGroups() {
+  if(state.players.length < state.groupSize) return alert("Yetersiz oyuncu sayısı!");
+  if (!confirm("Grupları yeniden oluşturmak mevcut maçları ve skorları SIFIRLAYACAKTIR. Devam edilsin mi?")) return;
+  generateGroups();
+  document.getElementById('btnLockCheckbox').checked = false;
+  toggleGroupButtonLock();
+}
+
+function reassignAllBoards(){
+  const bc = state.boardCount;
+  if(state.matches) state.matches.flat().forEach((m,i)=>{ m.board = (i % bc) + 1; });
+  calculateMatchTimes(); render();
+}
+
+function calculateMatchTimes(){
+  if (!state.matches) return;
+  let counters = {}; for(let b=1; b<=state.boardCount; b++) counters[b] = 0;
+  const [sh, sm] = state.startTime.split(':').map(Number);
+  state.matches.flat().forEach(m => {
+    let b = m.board; let idx = counters[b] || 0;
+    let tot = sh * 60 + sm + (idx * state.matchDuration);
+    m.timeString = String(Math.floor(tot/60)%24).padStart(2,'0') + ':' + String(tot%60).padStart(2,'0');
+    counters[b] = idx + 1;
+  });
+}
+
+function generateGroups(){
+  let size = state.groupSize; let totalPlayers = state.players.length;
+  let numGroups = Math.floor(totalPlayers / size) || 1;
+  let groups = Array.from({length: numGroups}, () => []);
+  
+  let shuffled = [...state.players].sort(() => Math.random() - 0.5);
+  shuffled.forEach((p, i) => groups[i % numGroups].push(p.id));
+
+  state.groups = groups;
+  state.matches = groups.map((g, gi)=> {
+    let pairs = []; for(let i=0;i<g.length;i++) for(let j=i+1;j<g.length;j++) pairs.push([i,j]);
+    return pairs.map(p=>({ p1: g[p[0]], p2: g[p[1]], legs: Array.from({length: state.legFormat}, ()=>({d1:'',r1:'',d2:'',r2:''})), forfeit: null, board: 1, timeString: "10:00", bullWinner: 1 }));
+  });
+  state.preBracket = null; state.main64Bracket = null; reassignAllBoards();
+}
+
+function computeMatch(m){
+  let w1=0, w2=0, d1tot=0, d2tot=0, s1tot=0, s2tot=0, playedLegs=0, hasError = false;
+  let initialStarter = m.bullWinner || 1;
+
+  m.legs.forEach((l, idx)=>{
+    let d1=parseFloat(l.d1), r1=parseFloat(l.r1), d2=parseFloat(l.d2), r2=parseFloat(l.r2);
+    l.error = "";
+    let p1Played = !isNaN(d1) && d1 > 0, p2Played = !isNaN(d2) && d2 > 0;
+    let p1HasRem = !isNaN(r1), p2HasRem = !isNaN(r2);
+
+    if(p1HasRem && r1 < 0){ l.error = "Hata: Kalan sayı 0'dan küçük olamaz!"; hasError = true; }
+    if(p2HasRem && r2 < 0){ l.error = "Hata: Kalan sayı 0'dan küçük olamaz!"; hasError = true; }
+    if(p1HasRem && p2HasRem && r1 === 0 && r2 === 0) { l.error = "Hata: İki oyuncu birden legi bitiremez!"; hasError = true; }
+
+    let legStarter = (idx % 2 === 0) ? initialStarter : (initialStarter === 1 ? 2 : 1);
+    if(p1Played || p2Played) {
+      let darts1 = p1Played ? d1 : 0, darts2 = p2Played ? d2 : 0;
+      if((r1 === 0 || r2 === 0) && darts1 > 0 && darts2 > 0 && Math.abs(darts1 - darts2) > 3) { l.error = "Hata: Ok farkı 3'ten büyük olamaz!"; hasError = true; }
+      if(legStarter === 1 && darts2 > darts1) { l.error = "Hata: P2 ok sayısı P1'i geçemez!"; hasError = true; }
+      if(legStarter === 2 && darts1 > darts2) { l.error = "Hata: P1 ok sayısı P2'yi geçemez!"; hasError = true; }
+    }
+    if(p1Played){ d1tot+=d1; s1tot+=(501-(isNaN(r1)?501:r1)); if(r1===0) w1++; playedLegs++; }
+    if(p2Played){ d2tot+=d2; s2tot+=(501-(isNaN(r2)?501:r2)); if(r2===0) w2++; playedLegs++; }
+  });
+
+  if(hasError) return { w1: 0, w2: 0, darts1: 0, darts2: 0, scored1: 0, scored2: 0, played: false, complete: false, points1: 0, points2: 0, hasError: true };
+  let played = playedLegs>0 || m.forfeit!=null;
+  let th = Math.ceil(m.legs.length/2);
+  let comp = m.forfeit!=null || w1>=th || w2>=th;
+  let p1=0, p2=0;
+  if(m.forfeit===1) p1=3; else if(m.forfeit===2) p2=3;
+  else if(comp){ if(w1>w2) p1=3; else if(w2>w1) p2=3; else {p1=1;p2=1;} }
+  return { w1, w2, darts1:d1tot, darts2:d2tot, scored1:s1tot, scored2:s2tot, played, complete:comp, points1:p1, points2:p2, winThreshold:th, hasError: false };
+}
+
+function getGenelSiralamaList(){
+  if(!state.groups) return [];
+  let all = []; 
+  state.groups.forEach((g,gi)=> computeStandings(gi).forEach((r,si)=> all.push({...r, gi, si:si+1})));
+  return all.sort((a,b)=>a.si-b.si || b.puan-a.puan || b.avrj-a.avrj || b.eyo-a.eyo);
+}
+
+function computeStandings(gi){
+  let g = state.groups[gi]; let t = {}; g.forEach(pid=> t[pid]={id:pid, name:playerName(pid), puan:0, avrj:0, dt:0, st:0});
+  state.matches[gi].forEach(m=>{
+    let c = computeMatch(m); if(!c.played) return;
+    let t1=t[m.p1], t2=t[m.p2];
+    if(c.complete){ t1.puan+=c.points1; t2.puan+=c.points2; t1.avrj+=(c.w1-c.w2); t2.avrj+=(c.w2-c.w1); }
+    t1.dt+=c.darts1; t1.st+=c.scored1; t2.dt+=c.darts2; t2.st+=c.scored2;
+  });
+  return Object.values(t).map(r=>({...r, eyo: r.dt>0 ? r.st/r.dt : 0}));
+}
+
+function playerName(id){ 
+  if(!id) return '—'; if(typeof id === 'object' && id.name) return id.name;
+  const p = state.players.find(x=>x.id===id); return p?p.name:'—'; 
+}
+function escapeHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function setLegValue(gi, mi, li, field, val){ state.matches[gi][mi].legs[li][field] = val; state.matches[gi][mi].forfeit=null; render(); }
+function setForfeit(gi, mi, who){ let m = state.matches[gi][mi]; m.forfeit = m.forfeit===who ? null : who; render(); }
+function changeBullWinner(gi, mi, who){ state.matches[gi][mi].bullWinner = parseInt(who); render(); }
+
+function initPreEliminationChart(){
+  let siralama = getGenelSiralamaList();
+  let direct = parseInt(document.getElementById('directQuota').value)||40;
+  let preCount = parseInt(document.getElementById('preQuota').value)||48;
+  
+  let preList = siralama.slice(direct, direct + preCount);
+  if(preList.length < 2) return alert("Ön eleme oluşturmak için yeterli oyuncu yok!");
+
+  let matches = [];
+  let len = preList.length;
+  for(let i=0; i<Math.ceil(len/2); i++){
+    let p1 = preList[i];
+    let p2 = (i === len - 1 - i) ? null : preList[len - 1 - i];
+    matches.push({
+      p1: p1 ? {id: p1.id, name: p1.name, puan: p1.puan, avrj: p1.avrj, eyo: p1.eyo} : null,
+      p2: p2 ? {id: p2.id, name: p2.name, puan: p2.puan, avrj: p2.avrj, eyo: p2.eyo} : null,
+      s1: '', s2: '', winner: null
+    });
+  }
+  state.preBracket = { matches };
+  document.getElementById('preBracketCard').style.display = 'block';
+  render();
+}
+
+function scorePreMatch(mi, s1, s2){
+  if(!state.preBracket || !state.preBracket.matches[mi]) return;
+  let m = state.preBracket.matches[mi];
+  m.s1 = s1; m.s2 = s2;
+  let v1 = parseInt(s1); let v2 = parseInt(s2);
+  if(!isNaN(v1) && !isNaN(v2)){
+    if(v1 > v2) m.winner = m.p1; else if(v2 > v1) m.winner = m.p2; else m.winner = null;
+  } else { m.winner = null; }
+  render();
+}
+
+function initMain64Chart(){
+  let siralama = getGenelSiralamaList();
+  let directCount = parseInt(document.getElementById('directQuota').value)||40;
+  
+  let mainPlayers = siralama.slice(0, directCount).map(p=>({
+    id: p.id, name: p.name, puan: p.puan, avrj: p.avrj, eyo: p.eyo
+  }));
+  
+  if(state.preBracket && state.preBracket.matches){
+    state.preBracket.matches.forEach(m=>{
+      if(m.winner) {
+        mainPlayers.push({
+          id: m.winner.id, name: m.winner.name, puan: m.winner.puan, avrj: m.winner.avrj, eyo: m.winner.eyo
+        });
+      }
+    });
+  }
+
+  while(mainPlayers.length < 64) {
+    mainPlayers.push({ id: null, name: 'BYE', puan: -999, avrj: -999, eyo: 0 });
+  }
+  
+  mainPlayers.sort((a, b) => b.puan - a.puan || b.avrj - a.avrj || b.eyo - a.eyo);
+
+  let round1 = [];
+  for(let i = 0; i < 32; i++){
+    let p1 = mainPlayers[i];
+    let p2 = mainPlayers[63 - i];
+    if (p1.id === null && p2.id === null) continue; 
+    round1.push({
+      p1: p1.id ? { id: p1.id, name: p1.name } : null,
+      p2: p2.id ? { id: p2.id, name: p2.name } : null,
+      s1: '', s2: '', winner: null
+    });
+  }
+
+  let rounds = [round1];
+  let curLen = round1.length;
+  while(curLen > 1){
+    curLen /= 2;
+    rounds.push(Array.from({length: curLen}, ()=>({ p1: null, p2: null, s1:'', s2:'', winner: null })));
+  }
+
+  state.main64Bracket = { rounds };
+  document.getElementById('bracketCard').style.display = 'block';
+  propagateMain64(); render();
+}
+
+function scoreMain64(ri, mi, s1, s2){
+  let m = state.main64Bracket.rounds[ri][mi];
+  m.s1 = s1; m.s2 = s2;
+  let v1 = parseInt(s1)||0, v2 = parseInt(s2)||0;
+  if(v1 > v2) m.winner = m.p1; else if(v2 > v1) m.winner = m.p2; else m.winner = null;
+  propagateMain64(); render();
+}
+
+function propagateMain64(){
+  if(!state.main64Bracket) return;
+  for(let r=0; r<state.main64Bracket.rounds.length-1; r++){
+    let curr = state.main64Bracket.rounds[r];
+    let next = state.main64Bracket.rounds[r+1];
+    curr.forEach((m, mi)=>{
+      let target = next[Math.floor(mi/2)];
+      if(mi % 2 === 0) target.p1 = m.winner; else target.p2 = m.winner;
+      let v1 = parseInt(target.s1)||0, v2 = parseInt(target.s2)||0;
+      if(v1 > v2) target.winner = target.p1; else if(v2 > v1) target.winner = target.p2; else target.winner = null;
+    });
+  }
+}
+
+function renderAna(){
+  let pm = state.matches ? state.matches.flat().filter(m=>computeMatch(m).played).length : 0;
+  let tm = state.matches ? state.matches.flat().length : 0;
+  document.getElementById('anaOzet').innerHTML = `
+    <div class="step"><div class="n">${state.players.length}</div><h4>Oyuncu</h4></div>
+    <div class="step"><div class="n">${state.groups?state.groups.length:0}</div><h4>Grup</h4></div>
+    <div class="step"><div class="n">${pm}/${tm}</div><h4>Grup Maçları</h4></div>
+  `;
+}
+function renderPlayers(){
+  let tbody = document.getElementById('playerTable'); tbody.innerHTML='';
+  state.players.forEach((p,i)=>{
+    tbody.innerHTML += `<tr><td class="num">${i+1}</td><td><input value="${escapeHtml(p.name)}" onchange="renamePlayer(${p.id},this.value)" style="width:100%"></td><td><button class="btn small secondary" onclick="removePlayer(${p.id})">Sil</button></td></tr>`;
+  });
+  document.getElementById('katilimSayilar').textContent = `Toplam: ${state.players.length}`;
+}
+function renderGroups(){
+  let grid = document.getElementById('groupsGrid'); if(!state.groups){ grid.innerHTML='Grup yok.'; return; }
+  grid.innerHTML = state.groups.map((g,gi)=>`<div class="group-card"><h3>GRUP ${gi+1}</h3><ol>${g.map(pid=>`<li>${escapeHtml(playerName(pid))}</li>`).join('')}</ol></div>`).join('');
+}
+function populateGroupFilter(){
+  let sel = document.getElementById('groupFilter'); if(!state.groups) return;
+  let v = sel.value; sel.innerHTML = state.groups.map((g,gi)=>`<option value="${gi}">Grup ${gi+1}</option>`).join('');
+  if(v && [...sel.options].some(o=>o.value===v)) sel.value=v;
+}
+
+function renderMatches(){
+  let container = document.getElementById('matchesContainer'); if(!state.groups){ container.innerHTML=''; return; }
+  let gi = parseInt(document.getElementById('groupFilter').value)||0; let mm = state.matches[gi];
+  container.innerHTML = mm.map((m,mi)=>{
+    let c = computeMatch(m); let sc = Math.min(m.legs.length, m.legs.filter(l=>(l.d1||l.d2||l.r1||l.r2)).length + 1);
+    let rows = []; let initStarter = m.bullWinner || 1;
+    for(let l=0; l<sc; l++) {
+      let currentLegStarter = (l % 2 === 0) ? initStarter : (initStarter === 1 ? 2 : 1);
+      let errRow = m.legs[l] && m.legs[l].error ? `<tr><td colspan="5" style="color:var(--red); font-size:0.75rem; font-weight:bold; padding: 4px; background: rgba(200,32,60,0.1); border-radius:4px;">⚠️ ${m.legs[l].error}</td></tr>` : '';
+      rows.push(`
+        <tr>
+          <td class="num">${currentLegStarter === 1 ? '•':''}L${l+1}${currentLegStarter === 2 ? '•':''}</td>
+          <td><input class="legnum" type="number" value="${m.legs[l]?m.legs[l].d1:''}" onchange="setLegValue(${gi},${mi},${l},'d1',this.value)"></td>
+          <td><input class="legnum" type="number" value="${m.legs[l]?m.legs[l].r1:''}" onchange="setLegValue(${gi},${mi},${l},'r1',this.value)"></td>
+          <td><input class="legnum" type="number" value="${m.legs[l]?m.legs[l].d2:''}" onchange="setLegValue(${gi},${mi},${l},'d2',this.value)"></td>
+          <td><input class="legnum" type="number" value="${m.legs[l]?m.legs[l].r2:''}" onchange="setLegValue(${gi},${mi},${l},'r2',this.value)"></td>
+        </tr>${errRow}`);
+    }
+    return `<div class="match-card">
+      <div class="match-head"><span>Maç ${mi+1} · B${m.board} · ${m.timeString}</span>
+        <select onchange="changeBullWinner(${gi},${mi},this.value)"><option value="1" ${initStarter===1?'selected':''}>P1 Bul</option><option value="2" ${initStarter===2?'selected':''}>P2 Bul</option></select>
+      </div>
+      <div class="match-players"><div>${escapeHtml(playerName(m.p1))}</div><div class="num">${c.w1}-${c.w2}</div><div style="text-align:right">${escapeHtml(playerName(m.p2))}</div></div>
+      <table class="leg-table"><thead><tr><th>Sıra</th><th>P1 Ok</th><th>P1 Kal</th><th>P2 Ok</th><th>P2 Kal</th></tr></thead><tbody>${rows.join('')}</tbody></table>
+    </div>`;
+  }).join('');
+}
+
+function renderStandings(){
+  let container = document.getElementById('standingsContainer'); if(!state.groups) return;
+  container.innerHTML = state.groups.map((g,gi)=>{
+    let rows = computeStandings(gi).sort((a,b)=>b.puan-a.puan || b.avrj-a.avrj || b.eyo-a.eyo);
+    return `<div class="group-card" style="width:100%; margin-bottom:12px;"><h3>Grup ${gi+1}</h3>
+      <table><thead><tr><th>#</th><th>Oyuncu</th><th>Puan</th><th>Avrj</th><th>EYO</th></tr></thead><tbody>
+      ${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${escapeHtml(r.name)}</td><td>${r.puan}</td><td>${r.avrj}</td><td>${r.eyo.toFixed(3)}</td></tr>`).join('')}
+      </tbody></table></div>`;
+  }).join('');
+}
+
+function renderGenelSiralama(){
+  let container = document.getElementById('genelSiralamaContainer'); if(!state.groups) return;
+  let all = getGenelSiralamaList();
+  container.innerHTML = `<table><thead><tr><th>Sıra</th><th>Oyuncu</th><th>Grup</th><th>İçi Sıra</th><th>Puan</th><th>Avrj</th><th>EYO</th></tr></thead><tbody>
+    ${all.map((r,i)=>`<tr><td>${i+1}</td><td>${escapeHtml(r.name)}</td><td>Grup ${r.gi+1}</td><td>${r.si}</td><td>${r.puan}</td><td>${r.avrj}</td><td>${r.eyo.toFixed(3)}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+
+function renderPreElimination(){
+  let container = document.getElementById('preBracketContainer');
+  if(!state.preBracket) { 
+    container.innerHTML = '<p class="note">Ön eleme tablosu henüz oluşturulmadı.</p>'; 
+    document.getElementById('preBracketCard').style.display = 'none';
+    return; 
+  }
+  document.getElementById('preBracketCard').style.display = 'block';
+  let html = `<div class="round-col"><h4>Ön Eleme Turu (Skor Esaslı)</h4>`;
+  state.preBracket.matches.forEach((m, mi)=>{
+    html += `
+      <div class="bmatch">
+        <div class="bp ${m.winner && m.winner.id===m.p1.id?'winner':''}">
+          <span>${m.p1 ? escapeHtml(m.p1.name) : 'BYE'}</span>
+          <input type="number" value="${m.s1}" oninput="scorePreMatch(${mi}, this.value, document.getElementById('pre_s2_${mi}').value)" id="pre_s1_${mi}">
+        </div>
+        <div class="bp ${m.winner && m.winner.id===m.p2?.id?'winner':''}">
+          <span>${m.p2 ? escapeHtml(m.p2.name) : 'BYE'}</span>
+          <input type="number" value="${m.s2}" oninput="scorePreMatch(${mi}, document.getElementById('pre_s1_${mi}').value, this.value)" id="pre_s2_${mi}">
+        </div>
+      </div>`;
+  });
+  html += `</div>`;
+  container.innerHTML = html;
+}
+
+function renderMain64(){
+  let container = document.getElementById('bracketContainer');
+  if(!state.main64Bracket) { 
+    container.innerHTML = '<p class="note">Son 64 tablosu tetiklenmedi.</p>'; 
+    document.getElementById('bracketCard').style.display = 'none';
+    return; 
+  }
+  document.getElementById('bracketCard').style.display = 'block';
+  let html = '';
+  state.main64Bracket.rounds.forEach((round, ri)=>{
+    let label = round.length===1?'Final':round.length===2?'Yarı Final':round.length===4?'Çeyrek Final':`Son ${round.length*2}`;
+    html += `<div class="round-col"><h4>${label}</h4>`;
+    round.forEach((m, mi)=>{
+      html += `
+        <div class="bmatch">
+          <div class="bp ${m.winner && m.p1 && m.winner.id===m.p1.id?'winner':''}">
+            <span>${m.p1 ? escapeHtml(m.p1.name) : 'BYE'}</span>
+            ${m.p1 && m.p2 ? `<input type="number" value="${m.s1}" oninput="scoreMain64(${ri},${mi},this.value,document.getElementById('m64_s2_${ri}_${mi}').value)" id="m64_s1_${ri}_${mi}">`:''}
+          </div>
+          <div class="bp ${m.winner && m.p2 && m.winner.id===m.p2.id?'winner':''}">
+            <span>${m.p2 ? escapeHtml(m.p2.name) : 'BYE'}</span>
+            ${m.p1 && m.p2 ? `<input type="number" value="${m.s2}" oninput="scoreMain64(${ri},${mi},document.getElementById('m64_s1_${ri}_${mi}').value,this.value)" id="m64_s2_${ri}_${mi}">`:''}
+          </div>
+        </div>`;
+    });
+    html += `</div>`;
+  });
+  container.innerHTML = html;
+}
+
+function renderReferee(){
+  let container = document.getElementById('refereeContainer'); if(!state.groups) return; container.innerHTML = '';
+  let bMap = {}; state.matches.flat().forEach(m=> { bMap[m.board]=bMap[m.board]||[]; bMap[m.board].push(m); });
+  Object.keys(bMap).forEach(b=>{
+    container.innerHTML += `<div class="referee-sheet"><h4>Board ${b}</h4><table><thead><tr><th>Saat</th><th>P1</th><th>P2</th><th>Skor</th></tr></thead><tbody>
+      ${bMap[b].map(m=>`<tr><td>${m.timeString}</td><td>${escapeHtml(playerName(m.p1))}</td><td>${escapeHtml(playerName(m.p2))}</td><td>${computeMatch(m).w1}-${computeMatch(m).w2}</td></tr>`).join('')}
+    </tbody></table></div>`;
+  });
+}
+
+function render(){
+  renderAna(); renderPlayers(); renderGroups(); populateGroupFilter(); renderMatches(); renderStandings(); renderGenelSiralama(); renderPreElimination(); renderMain64(); renderReferee();
+  if(typeof channel !== 'undefined'){ channel.postMessage({ type: 'DARTFEST_UPDATE', state: JSON.parse(JSON.stringify(state)) }); }
+}
+
+function exportData(){
+  let blob = new Blob([JSON.stringify(state)], {type:'application/json'});
+  let a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='dartfest_data.json'; a.click();
+}
+function importData(e){
+  let fr = new FileReader(); fr.onload = (evt)=>{ state = JSON.parse(evt.target.result); render(); }; fr.readAsText(e.target.files[0]);
+}
+function resetAll(){ state = { players: [], boardCount: 8, legFormat: 3, groupSize: 4, startTime: "10:00", matchDuration: 20, groups: null, matches: null, preBracket: null, main64Bracket: null }; render(); }
+function loadDemoData(){
+  state.players = Array.from({length:96}, (_,i)=>({id:i+1, name:`Oyuncu ${i+1} - TR`})); 
+  generateGroups();
+  alert("96 örnek oyuncu yüklendi ve gruplar oluşturuldu!");
+  render();
+}
+
+buildNav(); switchPanel('ana');
+</script>
+</body>
+</html>

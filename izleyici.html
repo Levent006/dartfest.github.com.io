@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DARTFEST — Canlı İzleyici Paneli</title>
+<style>
+  :root{
+    --bg:#100e0c;
+    --surface:#1b1815;
+    --surface-2:#241f1a;
+    --line:#372f27;
+    --cream:#f2ece0;
+    --muted:#a89c8a;
+    --red:#c8203c;
+    --green:#1f7a4d;
+    --gold:#d4a24c;
+    --mono:'JetBrains Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--cream);font-family:'Segoe UI',Arial,sans-serif;}
+  h1,h2,h3,h4{font-family:'Oswald','Arial Narrow',sans-serif;letter-spacing:.03em;text-transform:uppercase;margin:0 0 .4em 0;}
+
+  .hero{
+    position:relative;padding:24px 28px;
+    background:radial-gradient(circle at 92% -20%, rgba(200,32,60,.25), transparent 55%), var(--surface);
+    border-bottom:3px solid var(--red);
+  }
+  .hero h1{font-size:1.8rem;color:#fff;margin:0;}
+  .hero p{color:var(--muted);margin:5px 0 0;font-size:.9rem;}
+
+  nav{display:flex;background:var(--surface-2);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;}
+  nav button{appearance:none;border:none;background:transparent;color:var(--muted);padding:14px 20px;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;border-bottom:3px solid transparent;transition:.15s;}
+  nav button:hover{color:var(--cream);background:rgba(255,255,255,.03);}
+  nav button.active{color:#fff;border-bottom-color:var(--red);background:rgba(200,32,60,.08);}
+
+  main{max-width:1400px;margin:0 auto;padding:24px;}
+  .panel{display:none;animation:fade .2s ease;}
+  .panel.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px;}
+  .card h2{font-size:1.05rem;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px;}
+
+  table{width:100%;border-collapse:collapse;font-size:.88rem;}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;}
+  th{color:var(--gold);font-size:.72rem;text-transform:uppercase;font-weight:700;}
+  .num{font-family:var(--mono);}
+
+  .bracket{display:flex;gap:34px;overflow-x:auto;padding-bottom:20px;}
+  .round-col{display:flex;flex-direction:column;justify-content:space-around;min-width:260px;gap:14px;}
+  .round-col h4{font-size:.72rem;color:var(--gold);text-transform:uppercase;text-align:center;letter-spacing:.06em;margin-bottom:8px;}
+  
+  .bmatch{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:.8rem;}
+  .bmatch .bp{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;border-radius:4px;margin-bottom:2px;}
+  .bmatch .bp.winner{color:var(--green);font-weight:700;background:rgba(31,122,77,.12);}
+  .bmatch .bp .score-badge{font-family:var(--mono);font-weight:700;background:var(--surface);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center;}
+
+  .grid-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
+  .group-card{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+  .group-card h3{font-size:.85rem;color:var(--green);margin-bottom:8px;}
+  
+  .referee-sheet{background:#fff;color:#111;border-radius:6px;padding:18px;margin-bottom:14px;font-family:Arial,sans-serif;}
+  .referee-sheet h4{color:#111;border-bottom:2px solid #c8203c;padding-bottom:6px;margin:0 0 10px 0;}
+  .referee-sheet table{font-size:.85rem;width:100%;}
+  .referee-sheet th,.referee-sheet td{border-bottom:1px solid #ccc;color:#111;padding:6px 8px;}
+
+  .note{color:var(--muted);font-size:.85rem;text-align:center;padding:40px 0;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>🎯 DARTFEST — Canlı Yayın Ekranı</h1>
+  <p>Turnuva durumunu, puan tablolarını ve eliminasyon ağacını buradan canlı takip edebilirsiniz.</p>
+</header>
+
+<nav id="nav"></nav>
+
+<main>
+  <!-- ================= GRUP PUAN DURUMLARI ================= -->
+  <section class="panel" data-panel="puan">
+    <div id="standingsContainer">
+      <div class="note">Ana panelden veri bekleniyor... Gruplar oluşturulduğunda burada görünecektir.</div>
+    </div>
+  </section>
+
+  <!-- ================= GENEL SIRALAMA ================= -->
+  <section class="panel" data-panel="genel">
+    <div class="card">
+      <h2>Genel Turnuva Sıralaması</h2>
+      <div id="genelSiralamaContainer">
+        <div class="note">Veri bekleniyor...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SON 64 ELİMİNASYON TABLOSU ================= -->
+  <section class="panel" data-panel="eleme">
+    <div class="card">
+      <h2>Son 64 Pro Eliminasyon Ağacı</h2>
+      <div class="bracket" id="bracketContainer">
+        <div class="note">Son 64 eliminasyon ağacı henüz tetiklenmedi veya veri bekleniyor.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOARD - MAÇ SAATİ SEKME ALANI ================= -->
+  <section class="panel" data-panel="hakem">
+    <div class="card">
+      <h2>Canlı Board Dağılımı ve Maç Saatleri</h2>
+      <div id="refereeContainer">
+        <div class="note">Maç verileri bekleniyor...</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const channel = new BroadcastChannel('dartfest_live_channel');
+
+const PANELS = [
+  {id:'puan', label:'Grup Puan Durumları'},
+  {id:'genel', label:'Genel Sıralama'},
+  {id:'eleme', label:'Son 64 Eliminasyon Ağacı'},
+  {id:'hakem', label:'Board - Maç Saati'}
+];
+
+let state = { 
+  players: [], groups: null, matches: null, preBracket: null, main64Bracket: null 
+};
+let currentPanel = 'puan';
+
+function buildNav(){
+  const nav = document.getElementById('nav'); nav.innerHTML = '';
+  PANELS.forEach(p=>{
+    const b = document.createElement('button'); b.textContent = p.label; b.onclick = ()=>switchPanel(p.id); b.dataset.id = p.id; nav.appendChild(b);
+  });
+}
+
+function switchPanel(id){
+  currentPanel = id;
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active', b.dataset.id===id));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active', p.dataset.panel===id));
+  render();
+}
+
+channel.onmessage = function(event) {
+  if (event.data && event.data.type === 'DARTFEST_UPDATE') {
+    state = event.data.state;
+    render();
+  }
+};
+
+function playerName(id){ 
+  if(!id) return '—';
+  if(typeof id === 'object' && id.name) return id.name;
+  const p = state.players.find(x=>x.id===id); return p ? p.name : '—'; 
+}
+
+function escapeHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function computeMatch(m){
+  let w1=0, w2=0, d1tot=0, d2tot=0, s1tot=0, s2tot=0, playedLegs=0;
+  let initialStarter = m.bullWinner || 1;
+  
+  m.legs.forEach((l, idx)=>{
+    let d1=parseFloat(l.d1), r1=parseFloat(l.r1), d2=parseFloat(l.d2), r2=parseFloat(l.r2);
+    if(r1 < 0 || r2 < 0 || (r1 === 0 && r2 === 0)) return;
+    
+    if(!isNaN(d1) && d1 > 0){ d1tot+=d1; s1tot+=(501-(isNaN(r1)?501:r1)); if(r1===0) w1++; playedLegs++; }
+    if(!isNaN(d2) && d2 > 0){ d2tot+=d2; s2tot+=(501-(isNaN(r2)?501:r2)); if(r2===0) w2++; playedLegs++; }
+  });
+  
+  let played = playedLegs>0 || m.forfeit!=null;
+  let th = Math.ceil(m.legs.length/2);
+  let comp = m.forfeit!=null || w1>=th || w2>=th;
+  let p1=0, p2=0;
+  if(m.forfeit===1) p1=3; else if(m.forfeit===2) p2=3;
+  else if(comp){ if(w1>w2) p1=3; else if(w2>w1) p2=3; else {p1=1;p2=1;} }
+  return { w1, w2, darts1:d1tot, darts2:d2tot, scored1:s1tot, scored2:s2tot, played, complete:comp, points1:p1, points2:p2 };
+}
+
+function computeStandings(gi){
+  let g = state.groups[gi]; let t = {}; g.forEach(pid=> t[pid]={id:pid, name:playerName(pid), puan:0, avrj:0, dt:0, st:0});
+  if(state.matches && state.matches[gi]){
+    state.matches[gi].forEach(m=>{
+      let c = computeMatch(m); if(!c.played) return;
+      let t1=t[m.p1], t2=t[m.p2];
+      if(c.complete){ t1.puan+=c.points1; t2.puan+=c.points2; t1.avrj+=(c.w1-c.w2); t2.avrj+=(c.w2-c.w1); }
+      t1.dt+=c.darts1; t1.st+=c.scored1; t2.dt+=c.darts2; t2.st+=c.scored2;
+    });
+  }
+  return Object.values(t).map(r=>({...r, eyo: r.dt>0 ? r.st/r.dt : 0}));
+}
+
+function getGenelSiralamaList(){
+  if(!state.groups) return [];
+  let all = []; 
+  state.groups.forEach((g,gi)=> computeStandings(gi).forEach((r,si)=> all.push({...r, gi, si:si+1})));
+  return all.sort((a,b)=>a.si-b.si || b.puan-a.puan || b.avrj-a.avrj || b.eyo-a.eyo);
+}
+
+function renderStandings(){
+  let container = document.getElementById('standingsContainer');
+  if(!state.groups) { container.innerHTML = '<div class="note">Grup verisi bulunamadı.</div>'; return; }
+  container.innerHTML = state.groups.map((g,gi)=>{
+    let rows = computeStandings(gi).sort((a,b)=>b.puan-a.puan || b.avrj-a.avrj || b.eyo-a.eyo);
+    return `<div class="group-card" style="width:100%; margin-bottom:12px;"><h3>Grup ${gi+1}</h3>
+      <table>
+        <thead><tr><th>#</th><th>Oyuncu</th><th class="num">Puan</th><th class="num">Avrj</th><th class="num">EYO</th></tr></thead>
+        <tbody>
+          ${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${escapeHtml(r.name)}</td><td class="num">${r.puan}</td><td class="num">${r.avrj}</td><td class="num">${r.eyo.toFixed(3)}</td></tr>`).join('')}
+        </tbody>
+      </table></div>`;
+  }).join('');
+}
+
+function renderGenelSiralama(){
+  let container = document.getElementById('genelSiralamaContainer');
+  if(!state.groups) { container.innerHTML = '<div class="note">Sıralama verisi bulunamadı.</div>'; return; }
+  let all = getGenelSiralamaList();
+  container.innerHTML = `
+    <table>
+      <thead><tr><th>Sıra</th><th>Oyuncu</th><th>Grup</th><th class="num">İçi Sıra</th><th class="num">Puan</th><th class="num">Avrj</th><th class="num">EYO</th></tr></thead>
+      <tbody>
+        ${all.map((r,i)=>`<tr><td>${i+1}</td><td>${escapeHtml(r.name)}</td><td>Grup ${r.gi+1}</td><td class="num">${r.si}</td><td class="num">${r.puan}</td><td class="num">${r.avrj}</td><td class="num">${r.eyo.toFixed(3)}</td></tr>`).join('')}
+      </tbody>
+    </table>`;
+}
+
+function renderMain64(){
+  let container = document.getElementById('bracketContainer');
+  if(!state.main64Bracket || !state.main64Bracket.rounds) { 
+    container.innerHTML = '<div class="note">Son 64 ana tablosu henüz oluşturulmadı veya tetiklenmedi.</div>'; 
+    return; 
+  }
+  let html = '';
+  state.main64Bracket.rounds.forEach((round, ri)=>{
+    let label = round.length===1 ? 'Final' : round.length===2 ? 'Yarı Final' : round.length===4 ? 'Çeyrek Final' : `Son ${round.length*2}`;
+    html += `<div class="round-col"><h4>${label}</h4>`;
+    round.forEach((m)=>{
+      let s1 = m.s1 !== '' ? m.s1 : '-';
+      let s2 = m.s2 !== '' ? m.s2 : '-';
+      html += `
+        <div class="bmatch">
+          <div class="bp ${m.winner && m.p1 && m.winner.id===m.p1.id ? 'winner' : ''}">
+            <span>${m.p1 ? escapeHtml(m.p1.name) : 'BYE'}</span>
+            <span class="score-badge">${s1}</span>
+          </div>
+          <div class="bp ${m.winner && m.p2 && m.winner.id===m.p2.id ? 'winner' : ''}">
+            <span>${m.p2 ? escapeHtml(m.p2.name) : 'BYE'}</span>
+            <span class="score-badge">${s2}</span>
+          </div>
+        </div>`;
+    });
+    html += `</div>`;
+  });
+  container.innerHTML = html;
+}
+
+function renderRefereeLive(){
+  let container = document.getElementById('refereeContainer');
+  if(!state.groups || !state.matches) { 
+    container.innerHTML = '<div class="note">Dağılım için henüz maç verisi bulunmuyor.</div>'; 
+    return; 
+  }
+  container.innerHTML = '';
+  let bMap = {}; 
+  state.matches.flat().forEach(m=> { bMap[m.board] = bMap[m.board] || []; bMap[m.board].push(m); });
+  
+  Object.keys(bMap).forEach(b=>{
+    container.innerHTML += `
+      <div class="referee-sheet">
+        <h4>Board ${b}</h4>
+        <table>
+          <thead><tr><th>Saat</th><th>P1</th><th>P2</th><th>Skor Durumu</th></tr></thead>
+          <tbody>
+            ${bMap[b].map(m=>`<tr><td>${m.timeString}</td><td>${escapeHtml(playerName(m.p1))}</td><td>${escapeHtml(playerName(m.p2))}</td><td><b>${computeMatch(m).w1} - ${computeMatch(m).w2}</b></td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  });
+}
+
+function render(){
+  renderStandings();
+  renderGenelSiralama();
+  renderMain64();
+  renderRefereeLive();
+}
+
+buildNav(); 
+switchPanel('puan');
+</script>
+</body>
+</html>
