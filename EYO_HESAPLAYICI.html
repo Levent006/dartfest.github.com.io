@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>501 EYO Hesaplayıcı (PDO 501)</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --accent-color: #ffcc00;
+            --text-color: #ffffff;
+            --text-muted: #aaaaaa;
+            --border-color: #333333;
+            --success-color: #00cc66;
+            --danger-color: #ff3333;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+            border: 1px solid var(--border-color);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .stat-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--text-color);
+        }
+
+        .stat-value.highlight {
+            color: var(--accent-color);
+            font-size: 24px;
+        }
+
+        .input-section {
+            background: rgba(0,0,0,0.2);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+        }
+
+        .input-row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .input-group {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            background: #2a2a2a;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 12px;
+            color: white;
+            font-size: 16px;
+            text-align: center;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        input:focus {
+            border-color: var(--accent-color);
+        }
+
+        button {
+            width: 100%;
+            background: var(--accent-color);
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            text-transform: uppercase;
+        }
+
+        button:active {
+            opacity: 0.8;
+        }
+
+        .history-section {
+            margin-top: 20px;
+        }
+
+        .history-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .clear-btn {
+            background: transparent;
+            color: var(--danger-color);
+            padding: 4px 8px;
+            font-size: 12px;
+            border: 1px solid var(--danger-color);
+            border-radius: 4px;
+            width: auto;
+            text-transform: none;
+        }
+
+        .table-container {
+            max-height: 250px;
+            overflow-y: auto;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        th {
+            background: #252525;
+            padding: 10px;
+            font-weight: 600;
+            color: var(--text-muted);
+            position: sticky;
+            top: 0;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid var(--border-color);
+            background: #1e1e1e;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .delete-row {
+            color: var(--danger-color);
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>501 EYO Hesaplayıcı</h1>
+        <div class="subtitle">@Levent </div>
+        
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-label">Toplam Ok</div>
+                <div id="total-darts" class="stat-value">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Toplam Sayı</div>
+                <div id="total-score" class="stat-value">0</div>
+            </div>
+            <div class="stat-box" style="border-color: var(--accent-color);">
+                <div class="stat-label" style="color: var(--accent-color);">EYO</div>
+                <div id="eyo-value" class="stat-value highlight">0.000</div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="dart-count">Atılan Ok Sayısı</label>
+                    <input type="number" id="dart-count" inputmode="numeric" placeholder="Örn: 21">
+                </div>
+                <div class="input-group">
+                    <label for="remaining-count">Kalan Sayı</label>
+                    <input type="number" id="remaining-count" inputmode="numeric" placeholder="Örn: 40" value="0">
+                </div>
+            </div>
+            <button onclick="addLeg()">Leg Verisi Ekle</button>
+        </div>
+
+        <div class="history-section">
+            <div class="history-header">
+                <span>Oynanan Legler</span>
+                <button class="clear-btn" onclick="clearHistory()">Temizle</button>
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Leg</th>
+                            <th>Ok Sayısı</th>
+                            <th>Kalan Sayı</th>
+                            <th>Atılan Skor</th>
+                            <th>Sil</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-body">
+                        <!-- Rows will be added dynamically -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initial exact data from your original spreadsheet
+        let history = [
+            { id: 1, darts: 18, remaining: 0 },
+            { id: 2, darts: 21, remaining: 40 },
+            { id: 3, darts: 24, remaining: 10 },
+            { id: 4, darts: 21, remaining: 0 },
+            { id: 5, darts: 19, remaining: 0 }
+        ];
+
+        function updateUI() {
+            const tbody = document.getElementById('history-body');
+            tbody.innerHTML = '';
+            
+            let totalDarts = 0;
+            let totalScore = 0;
+
+            history.forEach((row, index) => {
+                totalDarts += row.darts;
+                // Score hit in this leg = 501 - remaining score
+                let legScore = 501 - row.remaining;
+                totalScore += legScore;
+
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${index + 1}</td>
+                    <td>${row.darts}</td>
+                    <td>${row.remaining}</td>
+                    <td>${legScore}</td>
+                    <td class="delete-row" onclick="deleteRow(${index})">×</td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            // EYO calculation from spreadsheet logic: Toplam Atılan Skor / Toplam Ok Sayısı
+            let eyo = totalDarts > 0 ? (totalScore / totalDarts) : 0;
+
+            document.getElementById('total-darts').innerText = totalDarts;
+            document.getElementById('total-score').innerText = totalScore;
+            document.getElementById('eyo-value').innerText = eyo.toFixed(3);
+            
+            localStorage.setItem('dart_eyo_fixed_history', JSON.stringify(history));
+        }
+
+        function addLeg() {
+            const dartsInput = document.getElementById('dart-count');
+            const remainingInput = document.getElementById('remaining-count');
+
+            const darts = parseInt(dartsInput.value);
+            const remaining = parseInt(remainingInput.value);
+
+            if (isNaN(darts) || isNaN(remaining) || darts <= 0 || remaining < 0 || remaining >= 501) {
+                alert('Lütfen geçerli ok sayısı ve kalan sayı (0-500 arası) giriniz.');
+                return;
+            }
+
+            history.push({
+                id: Date.now(),
+                darts: darts,
+                remaining: remaining
+            });
+
+            dartsInput.value = '';
+            remainingInput.value = '0';
+            updateUI();
+        }
+
+        function deleteRow(index) {
+            history.splice(index, 1);
+            updateUI();
+        }
+
+        function clearHistory() {
+            if (confirm('Tüm geçmişi silmek istediğinize emin misiniz?')) {
+                history = [];
+                updateUI();
+            }
+        }
+
+        const saved = localStorage.getItem('dart_eyo_fixed_history');
+        if (saved) {
+            history = JSON.parse(saved);
+        }
+
+        updateUI();
+    </script>
+</body>
+</html>
