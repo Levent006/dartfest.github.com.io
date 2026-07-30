@@ -1,0 +1,8984 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "Alican Çufadar-ANK"
+    },
+    {
+      "id": 2,
+      "name": "Semih Can Taş-ANT"
+    },
+    {
+      "id": 3,
+      "name": "Kadir Sarıaslan-EGE"
+    },
+    {
+      "id": 4,
+      "name": "Çiğdem Özkan-İST"
+    },
+    {
+      "id": 5,
+      "name": "Berkay Tunçel - ANK"
+    },
+    {
+      "id": 6,
+      "name": "Tuna Doğrusöz_ANT"
+    },
+    {
+      "id": 7,
+      "name": "Kağan Şallı-EGE"
+    },
+    {
+      "id": 8,
+      "name": "Emin Can Özdemir-İST"
+    },
+    {
+      "id": 9,
+      "name": "Burak Bozoklu-ANK"
+    },
+    {
+      "id": 10,
+      "name": "Anıl Demirel-BUR"
+    },
+    {
+      "id": 11,
+      "name": "Kerim Orbay-EGE"
+    },
+    {
+      "id": 12,
+      "name": "Eren Peker-İST"
+    },
+    {
+      "id": 13,
+      "name": "Cem Canik-ANK"
+    },
+    {
+      "id": 14,
+      "name": "Anıl Kocadoğru-BUR"
+    },
+    {
+      "id": 15,
+      "name": "Mehmet Cura-EGE"
+    },
+    {
+      "id": 16,
+      "name": "Emre Özden-İST"
+    },
+    {
+      "id": 17,
+      "name": "Çağrı Turgut-ANK"
+    },
+    {
+      "id": 18,
+      "name": "Doğuhan Sevinç-BUR"
+    },
+    {
+      "id": 19,
+      "name": "Meltem Ergüz-EGE"
+    },
+    {
+      "id": 20,
+      "name": "Esma Subaşı-İST"
+    },
+    {
+      "id": 21,
+      "name": "Doğan Asık- ANK"
+    },
+    {
+      "id": 22,
+      "name": "Merve Özcan-BUR"
+    },
+    {
+      "id": 23,
+      "name": "Mustafa Gün-EGE"
+    },
+    {
+      "id": 24,
+      "name": "Ferhat Kayrak-İST"
+    },
+    {
+      "id": 25,
+      "name": "Efe Canpınar-ANK"
+    },
+    {
+      "id": 26,
+      "name": "Samet Emren-BUR"
+    },
+    {
+      "id": 27,
+      "name": "Neşe Toscalı-EGE"
+    },
+    {
+      "id": 28,
+      "name": "Figen Kösebağ-İST"
+    },
+    {
+      "id": 29,
+      "name": "Efsun Turan-ANK"
+    },
+    {
+      "id": 30,
+      "name": "Seda Çalışkan-BUR"
+    },
+    {
+      "id": 31,
+      "name": "Oğuz Arslan-EGE"
+    },
+    {
+      "id": 32,
+      "name": "Gökhan Bostancı-İST"
+    },
+    {
+      "id": 33,
+      "name": "Oktay Sevinç-ANK"
+    },
+    {
+      "id": 34,
+      "name": "Semih Can Özen-BUR"
+    },
+    {
+      "id": 35,
+      "name": "Onur Ersoy-EGE"
+    },
+    {
+      "id": 36,
+      "name": "İlayda Kaya-İST"
+    },
+    {
+      "id": 37,
+      "name": "Gökçen Dural-ANK"
+    },
+    {
+      "id": 38,
+      "name": "Sezer Çoban-BUR"
+    },
+    {
+      "id": 39,
+      "name": "Özlem Tanıska-EGE"
+    },
+    {
+      "id": 40,
+      "name": "İrem Kuzgun-İST"
+    },
+    {
+      "id": 41,
+      "name": "Gülşah Can-ANK"
+    },
+    {
+      "id": 42,
+      "name": "Ahmet Meydanlioglu-EGE"
+    },
+    {
+      "id": 43,
+      "name": "Selçuk Yazıcı-EGE"
+    },
+    {
+      "id": 44,
+      "name": "Maral Agh-İST"
+    },
+    {
+      "id": 45,
+      "name": "Kağan Oğuz-ANK"
+    },
+    {
+      "id": 46,
+      "name": "Ahmet Özbek-EGE"
+    },
+    {
+      "id": 47,
+      "name": "Serdar Köseoğlu-EGE"
+    },
+    {
+      "id": 48,
+      "name": "Mehmet Kırtaş-İST"
+    },
+    {
+      "id": 49,
+      "name": "LeventTümtürk-ANK"
+    },
+    {
+      "id": 50,
+      "name": "Akif Bayık-EGE"
+    },
+    {
+      "id": 51,
+      "name": "Serhan Özkebapci-EGE"
+    },
+    {
+      "id": 52,
+      "name": "Melih Özcan-İST"
+    },
+    {
+      "id": 53,
+      "name": "Eren Köse-ANK"
+    },
+    {
+      "id": 54,
+      "name": "Aydın Işıkman-EGE"
+    },
+    {
+      "id": 55,
+      "name": "Serkan Gürsoy-EGE"
+    },
+    {
+      "id": 56,
+      "name": "Murat Pınarcı-İST"
+    },
+    {
+      "id": 57,
+      "name": "Mervan Gerwen-ANK"
+    },
+    {
+      "id": 58,
+      "name": "Betül Öner-EGE"
+    },
+    {
+      "id": 59,
+      "name": "Taylan Tayfur-EGE"
+    },
+    {
+      "id": 60,
+      "name": "Nisa Nur Pehlivan-İST"
+    },
+    {
+      "id": 61,
+      "name": "Mürsel Yavuz-ANK"
+    },
+    {
+      "id": 62,
+      "name": "Can Aksakal-EGE"
+    },
+    {
+      "id": 63,
+      "name": "Uzay Kadakoğlu-EGE"
+    },
+    {
+      "id": 64,
+      "name": "Özlem Sallahoğlu-İST"
+    },
+    {
+      "id": 65,
+      "name": "Okan Kabasakal (Ank)"
+    },
+    {
+      "id": 66,
+      "name": "Can çoban-EGE"
+    },
+    {
+      "id": 67,
+      "name": "Ceyhun Dağlı-EGE"
+    },
+    {
+      "id": 68,
+      "name": "Ömer Maraşlıgil-İST"
+    },
+    {
+      "id": 69,
+      "name": "Ruşen Çelik-ANK"
+    },
+    {
+      "id": 70,
+      "name": "Cem Koral-EGE"
+    },
+    {
+      "id": 71,
+      "name": "A. Erçin Işık-ESK"
+    },
+    {
+      "id": 72,
+      "name": "Raman Rengin-İST"
+    },
+    {
+      "id": 73,
+      "name": "Sedat Özel-ANK"
+    },
+    {
+      "id": 74,
+      "name": "Cihan Kayhan-EGE"
+    },
+    {
+      "id": 75,
+      "name": "Can Gençer-ESK"
+    },
+    {
+      "id": 76,
+      "name": "Serdar Şatır-İST"
+    },
+    {
+      "id": 77,
+      "name": "Selçuk Kaya-ANK"
+    },
+    {
+      "id": 78,
+      "name": "Demet Şen-EGE"
+    },
+    {
+      "id": 79,
+      "name": "Fatih Özcan -ESK"
+    },
+    {
+      "id": 80,
+      "name": "Sinan Akdoğan-İST"
+    },
+    {
+      "id": 81,
+      "name": "Serkan Kabal-ANK"
+    },
+    {
+      "id": 82,
+      "name": "Deniz Ekin Üzen-EGE"
+    },
+    {
+      "id": 83,
+      "name": "Görkem Taylan-ESK"
+    },
+    {
+      "id": 84,
+      "name": "Çağla Ören-İST"
+    },
+    {
+      "id": 85,
+      "name": "Şeyma Öztürk-ANK"
+    },
+    {
+      "id": 86,
+      "name": "Eda Özbalkan-EGE"
+    },
+    {
+      "id": 87,
+      "name": "Özer Zoroğlu-ESK"
+    },
+    {
+      "id": 88,
+      "name": "Sırrı Tugayoğlu -İST"
+    },
+    {
+      "id": 89,
+      "name": "Tuğba Oğuz-ANK"
+    },
+    {
+      "id": 90,
+      "name": "Emre Türkler-EGE"
+    },
+    {
+      "id": 91,
+      "name": "Öznur Albuz-ESK"
+    },
+    {
+      "id": 92,
+      "name": "Şükran Apaydın-İST"
+    },
+    {
+      "id": 93,
+      "name": "Ümit Yılmaz-ANK"
+    },
+    {
+      "id": 94,
+      "name": "Erdem Soysal-EGE"
+    },
+    {
+      "id": 95,
+      "name": "Uğur Evirgen-ESK"
+    },
+    {
+      "id": 96,
+      "name": "Uğur Ünal-İST"
+    },
+    {
+      "id": 97,
+      "name": "Volkan Okbay-ANK"
+    },
+    {
+      "id": 98,
+      "name": "Erdinç Kırkpınar-EGE"
+    },
+    {
+      "id": 99,
+      "name": "Volkan Furkan Özdemir-ESK"
+    },
+    {
+      "id": 100,
+      "name": "Utku Temur-İST"
+    },
+    {
+      "id": 101,
+      "name": "Yavuz Uluğ-ANK"
+    },
+    {
+      "id": 102,
+      "name": "Eros Güven-EGE"
+    },
+    {
+      "id": 103,
+      "name": "Zafer Çolak-ESK"
+    },
+    {
+      "id": 104,
+      "name": "Yüsra Güler-İST"
+    },
+    {
+      "id": 105,
+      "name": "Zeynep Koç-ANK"
+    },
+    {
+      "id": 106,
+      "name": "Mahmut Baydar-EGE"
+    },
+    {
+      "id": 107,
+      "name": "Abdullah Uçar-İST"
+    },
+    {
+      "id": 108,
+      "name": "Ayşe Öztoprak-İST"
+    },
+    {
+      "id": 109,
+      "name": "Ahmet Ersin-ANT"
+    },
+    {
+      "id": 110,
+      "name": "Fatih Kaan Akkuş-EGE"
+    },
+    {
+      "id": 111,
+      "name": "Alber ErdoğmuşİST"
+    },
+    {
+      "id": 112,
+      "name": "Özkan Gündoğdu-ANT"
+    },
+    {
+      "id": 113,
+      "name": "Cihan Öner_ANT"
+    },
+    {
+      "id": 114,
+      "name": "Gökhan Oktay-EGE"
+    },
+    {
+      "id": 115,
+      "name": "Ali Uğur Bulut-İST"
+    },
+    {
+      "id": 116,
+      "name": "Gizem Güven-İST"
+    },
+    {
+      "id": 117,
+      "name": "Ece Sarıtepe_ANT"
+    },
+    {
+      "id": 118,
+      "name": "Hasan Bozdağ-EGE"
+    },
+    {
+      "id": 119,
+      "name": "Alperen Çaktı-İST"
+    },
+    {
+      "id": 120,
+      "name": "Fetih Kaya-AVU"
+    },
+    {
+      "id": 121,
+      "name": "Erdinç Boran-ANT"
+    },
+    {
+      "id": 122,
+      "name": "Hasan Eryılmaz-EGE"
+    },
+    {
+      "id": 123,
+      "name": "Barbaros Karataş-İST"
+    },
+    {
+      "id": 124,
+      "name": "Kamil Kandemir-AVU"
+    },
+    {
+      "id": 125,
+      "name": "Halil Can Yıldız-ANT"
+    },
+    {
+      "id": 126,
+      "name": "Berat Aydın-İST"
+    },
+    {
+      "id": 127,
+      "name": "Hakan Aydın-ANK"
+    },
+    {
+      "id": 128,
+      "name": "İsmail Yuzgenkaya-EGE"
+    }
+  ],
+  "boardCount": 16,
+  "legFormat": 3,
+  "groupSize": 4,
+  "startTime": "10:00",
+  "matchDuration": 20,
+  "groups": [
+    [
+      72,
+      39,
+      117,
+      49
+    ],
+    [
+      26,
+      47,
+      97,
+      24
+    ],
+    [
+      69,
+      27,
+      28,
+      83
+    ],
+    [
+      15,
+      88,
+      101,
+      51
+    ],
+    [
+      55,
+      60,
+      1,
+      94
+    ],
+    [
+      20,
+      61,
+      125,
+      11
+    ],
+    [
+      73,
+      64,
+      43,
+      34
+    ],
+    [
+      102,
+      80,
+      127,
+      22
+    ],
+    [
+      89,
+      46,
+      108,
+      23
+    ],
+    [
+      110,
+      104,
+      29,
+      38
+    ],
+    [
+      70,
+      77,
+      84,
+      4
+    ],
+    [
+      68,
+      121,
+      3,
+      53
+    ],
+    [
+      41,
+      56,
+      58,
+      79
+    ],
+    [
+      21,
+      78,
+      16,
+      6
+    ],
+    [
+      12,
+      13,
+      91,
+      63
+    ],
+    [
+      85,
+      90,
+      36,
+      87
+    ],
+    [
+      33,
+      59,
+      32,
+      109
+    ],
+    [
+      65,
+      67,
+      118,
+      107
+    ],
+    [
+      52,
+      71,
+      124,
+      35
+    ],
+    [
+      95,
+      66,
+      5,
+      92
+    ],
+    [
+      30,
+      45,
+      98,
+      126
+    ],
+    [
+      111,
+      48,
+      122,
+      62
+    ],
+    [
+      112,
+      17,
+      100,
+      19
+    ],
+    [
+      74,
+      75,
+      8,
+      57
+    ],
+    [
+      76,
+      54,
+      128,
+      2
+    ],
+    [
+      96,
+      37,
+      7,
+      103
+    ],
+    [
+      18,
+      25,
+      82,
+      116
+    ],
+    [
+      40,
+      113,
+      93,
+      114
+    ],
+    [
+      99,
+      115,
+      81,
+      42
+    ],
+    [
+      31,
+      105,
+      14,
+      123
+    ],
+    [
+      120,
+      50,
+      106,
+      44
+    ],
+    [
+      9,
+      10,
+      119,
+      86
+    ]
+  ],
+  "matches": [
+    [
+      {
+        "p1": 72,
+        "p2": 39,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 72,
+        "p2": 117,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 72,
+        "p2": 49,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 39,
+        "p2": 117,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 39,
+        "p2": 49,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 117,
+        "p2": 49,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 1,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 26,
+        "p2": 47,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 2,
+        "board": 2,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 26,
+        "p2": 97,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 2,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 26,
+        "p2": 24,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 2,
+        "board": 2,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 47,
+        "p2": 97,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 2,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 47,
+        "p2": 24,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 1,
+        "board": 2,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 97,
+        "p2": 24,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": 2,
+        "board": 2,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 69,
+        "p2": 27,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 69,
+        "p2": 28,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 69,
+        "p2": 83,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 27,
+        "p2": 28,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 27,
+        "p2": 83,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 28,
+        "p2": 83,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 15,
+        "p2": 88,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 15,
+        "p2": 101,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 15,
+        "p2": 51,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 88,
+        "p2": 101,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 88,
+        "p2": 51,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 101,
+        "p2": 51,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 55,
+        "p2": 60,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 55,
+        "p2": 1,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 55,
+        "p2": 94,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 60,
+        "p2": 1,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 60,
+        "p2": 94,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 1,
+        "p2": 94,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 20,
+        "p2": 61,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 20,
+        "p2": 125,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 20,
+        "p2": 11,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 61,
+        "p2": 125,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 61,
+        "p2": 11,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 125,
+        "p2": 11,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 73,
+        "p2": 64,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 73,
+        "p2": 43,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 73,
+        "p2": 34,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 64,
+        "p2": 43,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 64,
+        "p2": 34,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 43,
+        "p2": 34,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 102,
+        "p2": 80,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 102,
+        "p2": 127,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 102,
+        "p2": 22,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 80,
+        "p2": 127,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 80,
+        "p2": 22,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 127,
+        "p2": 22,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 89,
+        "p2": 46,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 89,
+        "p2": 108,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 89,
+        "p2": 23,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 46,
+        "p2": 108,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 46,
+        "p2": 23,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 108,
+        "p2": 23,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 110,
+        "p2": 104,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 110,
+        "p2": 29,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 110,
+        "p2": 38,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 104,
+        "p2": 29,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 104,
+        "p2": 38,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 29,
+        "p2": 38,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 70,
+        "p2": 77,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 70,
+        "p2": 84,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 70,
+        "p2": 4,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 77,
+        "p2": 84,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 77,
+        "p2": 4,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 84,
+        "p2": 4,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 68,
+        "p2": 121,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 68,
+        "p2": 3,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 68,
+        "p2": 53,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 121,
+        "p2": 3,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 121,
+        "p2": 53,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 3,
+        "p2": 53,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 41,
+        "p2": 56,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 41,
+        "p2": 58,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 41,
+        "p2": 79,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 56,
+        "p2": 58,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 56,
+        "p2": 79,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 58,
+        "p2": 79,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 21,
+        "p2": 78,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 21,
+        "p2": 16,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 21,
+        "p2": 6,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 78,
+        "p2": 16,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 78,
+        "p2": 6,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 16,
+        "p2": 6,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 12,
+        "p2": 13,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 12,
+        "p2": 91,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 12,
+        "p2": 63,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 13,
+        "p2": 91,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 13,
+        "p2": 63,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 91,
+        "p2": 63,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 85,
+        "p2": 90,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "10:00",
+        "bullWinner": 1,
+        "slotIndex": 0
+      },
+      {
+        "p1": 85,
+        "p2": 36,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "13:20",
+        "bullWinner": 1,
+        "slotIndex": 10
+      },
+      {
+        "p1": 85,
+        "p2": 87,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "10:40",
+        "bullWinner": 1,
+        "slotIndex": 2
+      },
+      {
+        "p1": 90,
+        "p2": 36,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "12:40",
+        "bullWinner": 1,
+        "slotIndex": 8
+      },
+      {
+        "p1": 90,
+        "p2": 87,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "11:20",
+        "bullWinner": 1,
+        "slotIndex": 4
+      },
+      {
+        "p1": 36,
+        "p2": 87,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "12:00",
+        "bullWinner": 1,
+        "slotIndex": 6
+      }
+    ],
+    [
+      {
+        "p1": 33,
+        "p2": 59,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 33,
+        "p2": 32,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 33,
+        "p2": 109,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 59,
+        "p2": 32,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 59,
+        "p2": 109,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 32,
+        "p2": 109,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 1,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 65,
+        "p2": 67,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 65,
+        "p2": 118,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 65,
+        "p2": 107,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 67,
+        "p2": 118,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 67,
+        "p2": 107,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 118,
+        "p2": 107,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 2,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 52,
+        "p2": 71,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 52,
+        "p2": 124,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 52,
+        "p2": 35,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 71,
+        "p2": 124,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 71,
+        "p2": 35,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 124,
+        "p2": 35,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 3,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 95,
+        "p2": 66,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 95,
+        "p2": 5,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 95,
+        "p2": 92,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 66,
+        "p2": 5,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 66,
+        "p2": 92,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 5,
+        "p2": 92,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 4,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 30,
+        "p2": 45,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 30,
+        "p2": 98,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 30,
+        "p2": 126,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 45,
+        "p2": 98,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 45,
+        "p2": 126,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 98,
+        "p2": 126,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 5,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 111,
+        "p2": 48,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 111,
+        "p2": 122,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 111,
+        "p2": 62,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 48,
+        "p2": 122,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 48,
+        "p2": 62,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 122,
+        "p2": 62,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 6,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 112,
+        "p2": 17,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 112,
+        "p2": 100,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 112,
+        "p2": 19,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 17,
+        "p2": 100,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 17,
+        "p2": 19,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 100,
+        "p2": 19,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 7,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 74,
+        "p2": 75,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 74,
+        "p2": 8,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 74,
+        "p2": 57,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 75,
+        "p2": 8,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 75,
+        "p2": 57,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 8,
+        "p2": 57,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 8,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 76,
+        "p2": 54,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 76,
+        "p2": 128,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 76,
+        "p2": 2,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 54,
+        "p2": 128,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 54,
+        "p2": 2,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 128,
+        "p2": 2,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 9,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 96,
+        "p2": 37,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 96,
+        "p2": 7,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 96,
+        "p2": 103,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 37,
+        "p2": 7,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 37,
+        "p2": 103,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 7,
+        "p2": 103,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 10,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 18,
+        "p2": 25,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 18,
+        "p2": 82,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 18,
+        "p2": 116,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 25,
+        "p2": 82,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 25,
+        "p2": 116,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 82,
+        "p2": 116,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 11,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 40,
+        "p2": 113,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 40,
+        "p2": 93,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 40,
+        "p2": 114,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 113,
+        "p2": 93,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 113,
+        "p2": 114,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 93,
+        "p2": 114,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 12,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 99,
+        "p2": 115,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 99,
+        "p2": 81,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 99,
+        "p2": 42,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 115,
+        "p2": 81,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 115,
+        "p2": 42,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 81,
+        "p2": 42,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 13,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 31,
+        "p2": 105,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 31,
+        "p2": 14,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 31,
+        "p2": 123,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 105,
+        "p2": 14,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 105,
+        "p2": 123,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 14,
+        "p2": 123,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 14,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 120,
+        "p2": 50,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 120,
+        "p2": 106,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 120,
+        "p2": 44,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 50,
+        "p2": 106,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 50,
+        "p2": 44,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 106,
+        "p2": 44,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 15,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ],
+    [
+      {
+        "p1": 9,
+        "p2": 10,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "10:20",
+        "bullWinner": 1,
+        "slotIndex": 1
+      },
+      {
+        "p1": 9,
+        "p2": 119,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "13:40",
+        "bullWinner": 1,
+        "slotIndex": 11
+      },
+      {
+        "p1": 9,
+        "p2": 86,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "11:00",
+        "bullWinner": 1,
+        "slotIndex": 3
+      },
+      {
+        "p1": 10,
+        "p2": 119,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "13:00",
+        "bullWinner": 1,
+        "slotIndex": 9
+      },
+      {
+        "p1": 10,
+        "p2": 86,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "11:40",
+        "bullWinner": 1,
+        "slotIndex": 5
+      },
+      {
+        "p1": 119,
+        "p2": 86,
+        "legs": [
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          },
+          {
+            "d1": "",
+            "r1": "",
+            "d2": "",
+            "r2": "",
+            "error": ""
+          }
+        ],
+        "forfeit": null,
+        "board": 16,
+        "timeString": "12:20",
+        "bullWinner": 1,
+        "slotIndex": 7
+      }
+    ]
+  ],
+  "preBracket": {
+    "matches": [
+      {
+        "p1": {
+          "id": "46",
+          "name": "Ahmet Özbek-EGE",
+          "orderIndex": 0
+        },
+        "p2": {
+          "id": "74",
+          "name": "Cihan Kayhan-EGE",
+          "orderIndex": 47
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "74",
+          "name": "Cihan Kayhan-EGE",
+          "orderIndex": 47
+        }
+      },
+      {
+        "p1": {
+          "id": "38",
+          "name": "Sezer Çoban-BUR",
+          "orderIndex": 1
+        },
+        "p2": {
+          "id": "100",
+          "name": "Utku Temur-İST",
+          "orderIndex": 46
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "38",
+          "name": "Sezer Çoban-BUR",
+          "orderIndex": 1
+        }
+      },
+      {
+        "p1": {
+          "id": "70",
+          "name": "Cem Koral-EGE",
+          "orderIndex": 2
+        },
+        "p2": {
+          "id": "111",
+          "name": "Alber ErdoğmuşİST",
+          "orderIndex": 45
+        },
+        "s1": "2",
+        "s2": "0",
+        "winner": {
+          "id": "70",
+          "name": "Cem Koral-EGE",
+          "orderIndex": 2
+        }
+      },
+      {
+        "p1": {
+          "id": "53",
+          "name": "Eren Köse-ANK",
+          "orderIndex": 3
+        },
+        "p2": {
+          "id": "98",
+          "name": "Erdinç Kırkpınar-EGE",
+          "orderIndex": 44
+        },
+        "s1": "2",
+        "s2": "0",
+        "winner": {
+          "id": "53",
+          "name": "Eren Köse-ANK",
+          "orderIndex": 3
+        }
+      },
+      {
+        "p1": {
+          "id": "56",
+          "name": "Murat Pınarcı-İST",
+          "orderIndex": 4
+        },
+        "p2": {
+          "id": "92",
+          "name": "Şükran Apaydın-İST",
+          "orderIndex": 43
+        },
+        "s1": "0",
+        "s2": "2",
+        "winner": {
+          "id": "92",
+          "name": "Şükran Apaydın-İST",
+          "orderIndex": 43
+        }
+      },
+      {
+        "p1": {
+          "id": "16",
+          "name": "Emre Özden-İST",
+          "orderIndex": 5
+        },
+        "p2": {
+          "id": "71",
+          "name": "A. Erçin Işık-ESK",
+          "orderIndex": 42
+        },
+        "s1": "2",
+        "s2": "0",
+        "winner": {
+          "id": "16",
+          "name": "Emre Özden-İST",
+          "orderIndex": 5
+        }
+      },
+      {
+        "p1": {
+          "id": "13",
+          "name": "Cem Canik-ANK",
+          "orderIndex": 6
+        },
+        "p2": {
+          "id": "107",
+          "name": "Abdullah Uçar-İST",
+          "orderIndex": 41
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "13",
+          "name": "Cem Canik-ANK",
+          "orderIndex": 6
+        }
+      },
+      {
+        "p1": {
+          "id": "85",
+          "name": "Şeyma Öztürk-ANK",
+          "orderIndex": 7
+        },
+        "p2": {
+          "id": "59",
+          "name": "Taylan Tayfur-EGE",
+          "orderIndex": 40
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "59",
+          "name": "Taylan Tayfur-EGE",
+          "orderIndex": 40
+        }
+      },
+      {
+        "p1": {
+          "id": "33",
+          "name": "Oktay Sevinç-ANK",
+          "orderIndex": 8
+        },
+        "p2": {
+          "id": "87",
+          "name": "Özer Zoroğlu-ESK",
+          "orderIndex": 39
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "33",
+          "name": "Oktay Sevinç-ANK",
+          "orderIndex": 8
+        }
+      },
+      {
+        "p1": {
+          "id": "67",
+          "name": "Ceyhun Dağlı-EGE",
+          "orderIndex": 9
+        },
+        "p2": {
+          "id": "63",
+          "name": "Uzay Kadakoğlu-EGE",
+          "orderIndex": 38
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "63",
+          "name": "Uzay Kadakoğlu-EGE",
+          "orderIndex": 38
+        }
+      },
+      {
+        "p1": {
+          "id": "52",
+          "name": "Melih Özcan-İST",
+          "orderIndex": 10
+        },
+        "p2": {
+          "id": "21",
+          "name": "Doğan Asık- ANK",
+          "orderIndex": 37
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "52",
+          "name": "Melih Özcan-İST",
+          "orderIndex": 10
+        }
+      },
+      {
+        "p1": {
+          "id": "66",
+          "name": "Can çoban-EGE",
+          "orderIndex": 11
+        },
+        "p2": {
+          "id": "58",
+          "name": "Betül Öner-EGE",
+          "orderIndex": 36
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "66",
+          "name": "Can çoban-EGE",
+          "orderIndex": 11
+        }
+      },
+      {
+        "p1": {
+          "id": "45",
+          "name": "Kağan Oğuz-ANK",
+          "orderIndex": 12
+        },
+        "p2": {
+          "id": "68",
+          "name": "Ömer Maraşlıgil-İST",
+          "orderIndex": 35
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "45",
+          "name": "Kağan Oğuz-ANK",
+          "orderIndex": 12
+        }
+      },
+      {
+        "p1": {
+          "id": "62",
+          "name": "Can Aksakal-EGE",
+          "orderIndex": 13
+        },
+        "p2": {
+          "id": "77",
+          "name": "Selçuk Kaya-ANK",
+          "orderIndex": 34
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "62",
+          "name": "Can Aksakal-EGE",
+          "orderIndex": 13
+        }
+      },
+      {
+        "p1": {
+          "id": "19",
+          "name": "Meltem Ergüz-EGE",
+          "orderIndex": 14
+        },
+        "p2": {
+          "id": "104",
+          "name": "Yüsra Güler-İST",
+          "orderIndex": 33
+        },
+        "s1": "2",
+        "s2": "0",
+        "winner": {
+          "id": "19",
+          "name": "Meltem Ergüz-EGE",
+          "orderIndex": 14
+        }
+      },
+      {
+        "p1": {
+          "id": "57",
+          "name": "Mervan Gerwen-ANK",
+          "orderIndex": 15
+        },
+        "p2": {
+          "id": "89",
+          "name": "Tuğba Oğuz-ANK",
+          "orderIndex": 32
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "57",
+          "name": "Mervan Gerwen-ANK",
+          "orderIndex": 15
+        }
+      },
+      {
+        "p1": {
+          "id": "54",
+          "name": "Aydın Işıkman-EGE",
+          "orderIndex": 16
+        },
+        "p2": {
+          "id": "102",
+          "name": "Eros Güven-EGE",
+          "orderIndex": 31
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "102",
+          "name": "Eros Güven-EGE",
+          "orderIndex": 31
+        }
+      },
+      {
+        "p1": {
+          "id": "37",
+          "name": "Gökçen Dural-ANK",
+          "orderIndex": 17
+        },
+        "p2": {
+          "id": "64",
+          "name": "Özlem Sallahoğlu-İST",
+          "orderIndex": 30
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "64",
+          "name": "Özlem Sallahoğlu-İST",
+          "orderIndex": 30
+        }
+      },
+      {
+        "p1": {
+          "id": "25",
+          "name": "Efe Canpınar-ANK",
+          "orderIndex": 18
+        },
+        "p2": {
+          "id": "61",
+          "name": "Mürsel Yavuz-ANK",
+          "orderIndex": 29
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "61",
+          "name": "Mürsel Yavuz-ANK",
+          "orderIndex": 29
+        }
+      },
+      {
+        "p1": {
+          "id": "93",
+          "name": "Ümit Yılmaz-ANK",
+          "orderIndex": 19
+        },
+        "p2": {
+          "id": "60",
+          "name": "Nisa Nur Pehlivan-İST",
+          "orderIndex": 28
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "93",
+          "name": "Ümit Yılmaz-ANK",
+          "orderIndex": 19
+        }
+      },
+      {
+        "p1": {
+          "id": "81",
+          "name": "Serkan Kabal-ANK",
+          "orderIndex": 20
+        },
+        "p2": {
+          "id": "88",
+          "name": "Sırrı Tugayoğlu -İST",
+          "orderIndex": 27
+        },
+        "s1": "2",
+        "s2": "1",
+        "winner": {
+          "id": "81",
+          "name": "Serkan Kabal-ANK",
+          "orderIndex": 20
+        }
+      },
+      {
+        "p1": {
+          "id": "31",
+          "name": "Oğuz Arslan-EGE",
+          "orderIndex": 21
+        },
+        "p2": {
+          "id": "69",
+          "name": "Ruşen Çelik-ANK",
+          "orderIndex": 26
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "69",
+          "name": "Ruşen Çelik-ANK",
+          "orderIndex": 26
+        }
+      },
+      {
+        "p1": {
+          "id": "50",
+          "name": "Akif Bayık-EGE",
+          "orderIndex": 22
+        },
+        "p2": {
+          "id": "26",
+          "name": "Samet Emren-BUR",
+          "orderIndex": 25
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "26",
+          "name": "Samet Emren-BUR",
+          "orderIndex": 25
+        }
+      },
+      {
+        "p1": {
+          "id": "10",
+          "name": "Anıl Demirel-BUR",
+          "orderIndex": 23
+        },
+        "p2": {
+          "id": "117",
+          "name": "Ece Sarıtepe_ANT",
+          "orderIndex": 24
+        },
+        "s1": "1",
+        "s2": "2",
+        "winner": {
+          "id": "117",
+          "name": "Ece Sarıtepe_ANT",
+          "orderIndex": 24
+        }
+      }
+    ]
+  },
+  "main64Bracket": {
+    "rounds": [
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "74",
+            "name": "Cihan Kayhan-EGE",
+            "seed": 64
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        },
+        {
+          "p1": {
+            "id": "39",
+            "name": "Özlem Tanıska-EGE",
+            "seed": 33
+          },
+          "p2": {
+            "id": "9",
+            "name": "Burak Bozoklu-ANK",
+            "seed": 32
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "9",
+            "name": "Burak Bozoklu-ANK",
+            "seed": 32
+          }
+        },
+        {
+          "p1": {
+            "id": "32",
+            "name": "Gökhan Bostancı-İST",
+            "seed": 17
+          },
+          "p2": {
+            "id": "66",
+            "name": "Can çoban-EGE",
+            "seed": 48
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "66",
+            "name": "Can çoban-EGE",
+            "seed": 48
+          }
+        },
+        {
+          "p1": {
+            "id": "45",
+            "name": "Kağan Oğuz-ANK",
+            "seed": 49
+          },
+          "p2": {
+            "id": "36",
+            "name": "İlayda Kaya-İST",
+            "seed": 16
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "45",
+            "name": "Kağan Oğuz-ANK",
+            "seed": 49
+          }
+        },
+        {
+          "p1": {
+            "id": "23",
+            "name": "Mustafa Gün-EGE",
+            "seed": 9
+          },
+          "p2": {
+            "id": "26",
+            "name": "Samet Emren-BUR",
+            "seed": 56
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "23",
+            "name": "Mustafa Gün-EGE",
+            "seed": 9
+          }
+        },
+        {
+          "p1": {
+            "id": "38",
+            "name": "Sezer Çoban-BUR",
+            "seed": 41
+          },
+          "p2": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          }
+        },
+        {
+          "p1": {
+            "id": "2",
+            "name": "Semih Can Taş-ANT",
+            "seed": 25
+          },
+          "p2": {
+            "id": "80",
+            "name": "Sinan Akdoğan-İST",
+            "seed": 40
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "2",
+            "name": "Semih Can Taş-ANT",
+            "seed": 25
+          }
+        },
+        {
+          "p1": {
+            "id": "69",
+            "name": "Ruşen Çelik-ANK",
+            "seed": 57
+          },
+          "p2": {
+            "id": "22",
+            "name": "Merve Özcan-BUR",
+            "seed": 8
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "69",
+            "name": "Ruşen Çelik-ANK",
+            "seed": 57
+          }
+        },
+        {
+          "p1": {
+            "id": "1",
+            "name": "Alican Çufadar-ANK",
+            "seed": 5
+          },
+          "p2": {
+            "id": "102",
+            "name": "Eros Güven-EGE",
+            "seed": 60
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "102",
+            "name": "Eros Güven-EGE",
+            "seed": 60
+          }
+        },
+        {
+          "p1": {
+            "id": "55",
+            "name": "Serkan Gürsoy-EGE",
+            "seed": 37
+          },
+          "p2": {
+            "id": "40",
+            "name": "İrem Kuzgun-İST",
+            "seed": 28
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "55",
+            "name": "Serkan Gürsoy-EGE",
+            "seed": 37
+          }
+        },
+        {
+          "p1": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          },
+          "p2": {
+            "id": "16",
+            "name": "Emre Özden-İST",
+            "seed": 44
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          }
+        },
+        {
+          "p1": {
+            "id": "93",
+            "name": "Ümit Yılmaz-ANK",
+            "seed": 53
+          },
+          "p2": {
+            "id": "3",
+            "name": "Kadir Sarıaslan-EGE",
+            "seed": 12
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "3",
+            "name": "Kadir Sarıaslan-EGE",
+            "seed": 12
+          }
+        },
+        {
+          "p1": {
+            "id": "41",
+            "name": "Gülşah Can-ANK",
+            "seed": 13
+          },
+          "p2": {
+            "id": "57",
+            "name": "Mervan Gerwen-ANK",
+            "seed": 52
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "41",
+            "name": "Gülşah Can-ANK",
+            "seed": 13
+          }
+        },
+        {
+          "p1": {
+            "id": "13",
+            "name": "Cem Canik-ANK",
+            "seed": 45
+          },
+          "p2": {
+            "id": "5",
+            "name": "Berkay Tunçel - ANK",
+            "seed": 20
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "5",
+            "name": "Berkay Tunçel - ANK",
+            "seed": 20
+          }
+        },
+        {
+          "p1": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          },
+          "p2": {
+            "id": "51",
+            "name": "Serhan Özkebapci-EGE",
+            "seed": 36
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          }
+        },
+        {
+          "p1": {
+            "id": "63",
+            "name": "Uzay Kadakoğlu-EGE",
+            "seed": 61
+          },
+          "p2": {
+            "id": "15",
+            "name": "Mehmet Cura-EGE",
+            "seed": 4
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "15",
+            "name": "Mehmet Cura-EGE",
+            "seed": 4
+          }
+        },
+        {
+          "p1": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          },
+          "p2": {
+            "id": "59",
+            "name": "Taylan Tayfur-EGE",
+            "seed": 62
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          }
+        },
+        {
+          "p1": {
+            "id": "28",
+            "name": "Figen Kösebağ-İST",
+            "seed": 35
+          },
+          "p2": {
+            "id": "14",
+            "name": "Anıl Kocadoğru-BUR",
+            "seed": 30
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "14",
+            "name": "Anıl Kocadoğru-BUR",
+            "seed": 30
+          }
+        },
+        {
+          "p1": {
+            "id": "35",
+            "name": "Onur Ersoy-EGE",
+            "seed": 19
+          },
+          "p2": {
+            "id": "33",
+            "name": "Oktay Sevinç-ANK",
+            "seed": 46
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "35",
+            "name": "Onur Ersoy-EGE",
+            "seed": 19
+          }
+        },
+        {
+          "p1": {
+            "id": "19",
+            "name": "Meltem Ergüz-EGE",
+            "seed": 51
+          },
+          "p2": {
+            "id": "6",
+            "name": "Tuna Doğrusöz_ANT",
+            "seed": 14
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "6",
+            "name": "Tuna Doğrusöz_ANT",
+            "seed": 14
+          }
+        },
+        {
+          "p1": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          },
+          "p2": {
+            "id": "81",
+            "name": "Serkan Kabal-ANK",
+            "seed": 54
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          }
+        },
+        {
+          "p1": {
+            "id": "53",
+            "name": "Eren Köse-ANK",
+            "seed": 43
+          },
+          "p2": {
+            "id": "48",
+            "name": "Mehmet Kırtaş-İST",
+            "seed": 22
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "53",
+            "name": "Eren Köse-ANK",
+            "seed": 43
+          }
+        },
+        {
+          "p1": {
+            "id": "18",
+            "name": "Doğuhan Sevinç-BUR",
+            "seed": 27
+          },
+          "p2": {
+            "id": "20",
+            "name": "Esma Subaşı-İST",
+            "seed": 38
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "20",
+            "name": "Esma Subaşı-İST",
+            "seed": 38
+          }
+        },
+        {
+          "p1": {
+            "id": "64",
+            "name": "Özlem Sallahoğlu-İST",
+            "seed": 59
+          },
+          "p2": {
+            "id": "11",
+            "name": "Kerim Orbay-EGE",
+            "seed": 6
+          },
+          "s1": "31",
+          "s2": "",
+          "winner": {
+            "id": "64",
+            "name": "Özlem Sallahoğlu-İST",
+            "seed": 59
+          }
+        },
+        {
+          "p1": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          },
+          "p2": {
+            "id": "61",
+            "name": "Mürsel Yavuz-ANK",
+            "seed": 58
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          }
+        },
+        {
+          "p1": {
+            "id": "43",
+            "name": "Selçuk Yazıcı-EGE",
+            "seed": 39
+          },
+          "p2": {
+            "id": "7",
+            "name": "Kağan Şallı-EGE",
+            "seed": 26
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "43",
+            "name": "Selçuk Yazıcı-EGE",
+            "seed": 39
+          }
+        },
+        {
+          "p1": {
+            "id": "17",
+            "name": "Çağrı Turgut-ANK",
+            "seed": 23
+          },
+          "p2": {
+            "id": "70",
+            "name": "Cem Koral-EGE",
+            "seed": 42
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "70",
+            "name": "Cem Koral-EGE",
+            "seed": 42
+          }
+        },
+        {
+          "p1": {
+            "id": "117",
+            "name": "Ece Sarıtepe_ANT",
+            "seed": 55
+          },
+          "p2": {
+            "id": "29",
+            "name": "Efsun Turan-ANK",
+            "seed": 10
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "29",
+            "name": "Efsun Turan-ANK",
+            "seed": 10
+          }
+        },
+        {
+          "p1": {
+            "id": "12",
+            "name": "Eren Peker-İST",
+            "seed": 15
+          },
+          "p2": {
+            "id": "62",
+            "name": "Can Aksakal-EGE",
+            "seed": 50
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "62",
+            "name": "Can Aksakal-EGE",
+            "seed": 50
+          }
+        },
+        {
+          "p1": {
+            "id": "52",
+            "name": "Melih Özcan-İST",
+            "seed": 47
+          },
+          "p2": {
+            "id": "65",
+            "name": "Okan Kabasakal (Ank)",
+            "seed": 18
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "52",
+            "name": "Melih Özcan-İST",
+            "seed": 47
+          }
+        },
+        {
+          "p1": {
+            "id": "44",
+            "name": "Maral Agh-İST",
+            "seed": 31
+          },
+          "p2": {
+            "id": "24",
+            "name": "Ferhat Kayrak-İST",
+            "seed": 34
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "44",
+            "name": "Maral Agh-İST",
+            "seed": 31
+          }
+        },
+        {
+          "p1": {
+            "id": "92",
+            "name": "Şükran Apaydın-İST",
+            "seed": 63
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          }
+        }
+      ],
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "9",
+            "name": "Burak Bozoklu-ANK",
+            "seed": 32
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        },
+        {
+          "p1": {
+            "id": "66",
+            "name": "Can çoban-EGE",
+            "seed": 48
+          },
+          "p2": {
+            "id": "45",
+            "name": "Kağan Oğuz-ANK",
+            "seed": 49
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "45",
+            "name": "Kağan Oğuz-ANK",
+            "seed": 49
+          }
+        },
+        {
+          "p1": {
+            "id": "23",
+            "name": "Mustafa Gün-EGE",
+            "seed": 9
+          },
+          "p2": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          }
+        },
+        {
+          "p1": {
+            "id": "2",
+            "name": "Semih Can Taş-ANT",
+            "seed": 25
+          },
+          "p2": {
+            "id": "69",
+            "name": "Ruşen Çelik-ANK",
+            "seed": 57
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "2",
+            "name": "Semih Can Taş-ANT",
+            "seed": 25
+          }
+        },
+        {
+          "p1": {
+            "id": "102",
+            "name": "Eros Güven-EGE",
+            "seed": 60
+          },
+          "p2": {
+            "id": "55",
+            "name": "Serkan Gürsoy-EGE",
+            "seed": 37
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "55",
+            "name": "Serkan Gürsoy-EGE",
+            "seed": 37
+          }
+        },
+        {
+          "p1": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          },
+          "p2": {
+            "id": "3",
+            "name": "Kadir Sarıaslan-EGE",
+            "seed": 12
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          }
+        },
+        {
+          "p1": {
+            "id": "41",
+            "name": "Gülşah Can-ANK",
+            "seed": 13
+          },
+          "p2": {
+            "id": "5",
+            "name": "Berkay Tunçel - ANK",
+            "seed": 20
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "41",
+            "name": "Gülşah Can-ANK",
+            "seed": 13
+          }
+        },
+        {
+          "p1": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          },
+          "p2": {
+            "id": "15",
+            "name": "Mehmet Cura-EGE",
+            "seed": 4
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          }
+        },
+        {
+          "p1": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          },
+          "p2": {
+            "id": "14",
+            "name": "Anıl Kocadoğru-BUR",
+            "seed": 30
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          }
+        },
+        {
+          "p1": {
+            "id": "35",
+            "name": "Onur Ersoy-EGE",
+            "seed": 19
+          },
+          "p2": {
+            "id": "6",
+            "name": "Tuna Doğrusöz_ANT",
+            "seed": 14
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "35",
+            "name": "Onur Ersoy-EGE",
+            "seed": 19
+          }
+        },
+        {
+          "p1": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          },
+          "p2": {
+            "id": "53",
+            "name": "Eren Köse-ANK",
+            "seed": 43
+          },
+          "s1": "3",
+          "s2": "0",
+          "winner": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          }
+        },
+        {
+          "p1": {
+            "id": "20",
+            "name": "Esma Subaşı-İST",
+            "seed": 38
+          },
+          "p2": {
+            "id": "64",
+            "name": "Özlem Sallahoğlu-İST",
+            "seed": 59
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "20",
+            "name": "Esma Subaşı-İST",
+            "seed": 38
+          }
+        },
+        {
+          "p1": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          },
+          "p2": {
+            "id": "43",
+            "name": "Selçuk Yazıcı-EGE",
+            "seed": 39
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          }
+        },
+        {
+          "p1": {
+            "id": "70",
+            "name": "Cem Koral-EGE",
+            "seed": 42
+          },
+          "p2": {
+            "id": "29",
+            "name": "Efsun Turan-ANK",
+            "seed": 10
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "70",
+            "name": "Cem Koral-EGE",
+            "seed": 42
+          }
+        },
+        {
+          "p1": {
+            "id": "62",
+            "name": "Can Aksakal-EGE",
+            "seed": 50
+          },
+          "p2": {
+            "id": "52",
+            "name": "Melih Özcan-İST",
+            "seed": 47
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "62",
+            "name": "Can Aksakal-EGE",
+            "seed": 50
+          }
+        },
+        {
+          "p1": {
+            "id": "44",
+            "name": "Maral Agh-İST",
+            "seed": 31
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          }
+        }
+      ],
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "45",
+            "name": "Kağan Oğuz-ANK",
+            "seed": 49
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        },
+        {
+          "p1": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          },
+          "p2": {
+            "id": "2",
+            "name": "Semih Can Taş-ANT",
+            "seed": 25
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          }
+        },
+        {
+          "p1": {
+            "id": "55",
+            "name": "Serkan Gürsoy-EGE",
+            "seed": 37
+          },
+          "p2": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          }
+        },
+        {
+          "p1": {
+            "id": "41",
+            "name": "Gülşah Can-ANK",
+            "seed": 13
+          },
+          "p2": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          }
+        },
+        {
+          "p1": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          },
+          "p2": {
+            "id": "35",
+            "name": "Onur Ersoy-EGE",
+            "seed": 19
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          }
+        },
+        {
+          "p1": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          },
+          "p2": {
+            "id": "20",
+            "name": "Esma Subaşı-İST",
+            "seed": 38
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          }
+        },
+        {
+          "p1": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          },
+          "p2": {
+            "id": "70",
+            "name": "Cem Koral-EGE",
+            "seed": 42
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          }
+        },
+        {
+          "p1": {
+            "id": "62",
+            "name": "Can Aksakal-EGE",
+            "seed": 50
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          }
+        }
+      ],
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "8",
+            "name": "Emin Can Özdemir-İST",
+            "seed": 24
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        },
+        {
+          "p1": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          },
+          "p2": {
+            "id": "42",
+            "name": "Ahmet Meydanlioglu-EGE",
+            "seed": 29
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          }
+        },
+        {
+          "p1": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          },
+          "p2": {
+            "id": "4",
+            "name": "Çiğdem Özkan-İST",
+            "seed": 11
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          }
+        },
+        {
+          "p1": {
+            "id": "34",
+            "name": "Semih Can Özen-BUR",
+            "seed": 7
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          }
+        }
+      ],
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "30",
+            "name": "Seda Çalışkan-BUR",
+            "seed": 21
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        },
+        {
+          "p1": {
+            "id": "27",
+            "name": "Neşe Toscalı-EGE",
+            "seed": 3
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "",
+          "s2": "3",
+          "winner": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          }
+        }
+      ],
+      [
+        {
+          "p1": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          },
+          "p2": {
+            "id": "47",
+            "name": "Serdar Köseoğlu-EGE",
+            "seed": 2
+          },
+          "s1": "3",
+          "s2": "",
+          "winner": {
+            "id": "72",
+            "name": "Raman Rengin-İST",
+            "seed": 1
+          }
+        }
+      ]
+    ]
+  },
+  "seedingList": [
+    {
+      "id": "72",
+      "name": "Raman Rengin-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 1
+    },
+    {
+      "id": "47",
+      "name": "Serdar Köseoğlu-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 2
+    },
+    {
+      "id": "27",
+      "name": "Neşe Toscalı-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 3
+    },
+    {
+      "id": "15",
+      "name": "Mehmet Cura-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 4
+    },
+    {
+      "id": "1",
+      "name": "Alican Çufadar-ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 5
+    },
+    {
+      "id": "11",
+      "name": "Kerim Orbay-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 6
+    },
+    {
+      "id": "34",
+      "name": "Semih Can Özen-BUR",
+      "type": "Direkt Başvuru",
+      "seedPower": 7
+    },
+    {
+      "id": "22",
+      "name": "Merve Özcan-BUR",
+      "type": "Direkt Başvuru",
+      "seedPower": 8
+    },
+    {
+      "id": "23",
+      "name": "Mustafa Gün-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 9
+    },
+    {
+      "id": "29",
+      "name": "Efsun Turan-ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 10
+    },
+    {
+      "id": "4",
+      "name": "Çiğdem Özkan-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 11
+    },
+    {
+      "id": "3",
+      "name": "Kadir Sarıaslan-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 12
+    },
+    {
+      "id": "41",
+      "name": "Gülşah Can-ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 13
+    },
+    {
+      "id": "6",
+      "name": "Tuna Doğrusöz_ANT",
+      "type": "Direkt Başvuru",
+      "seedPower": 14
+    },
+    {
+      "id": "12",
+      "name": "Eren Peker-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 15
+    },
+    {
+      "id": "36",
+      "name": "İlayda Kaya-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 16
+    },
+    {
+      "id": "32",
+      "name": "Gökhan Bostancı-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 17
+    },
+    {
+      "id": "65",
+      "name": "Okan Kabasakal (Ank)",
+      "type": "Direkt Başvuru",
+      "seedPower": 18
+    },
+    {
+      "id": "35",
+      "name": "Onur Ersoy-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 19
+    },
+    {
+      "id": "5",
+      "name": "Berkay Tunçel - ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 20
+    },
+    {
+      "id": "30",
+      "name": "Seda Çalışkan-BUR",
+      "type": "Direkt Başvuru",
+      "seedPower": 21
+    },
+    {
+      "id": "48",
+      "name": "Mehmet Kırtaş-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 22
+    },
+    {
+      "id": "17",
+      "name": "Çağrı Turgut-ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 23
+    },
+    {
+      "id": "8",
+      "name": "Emin Can Özdemir-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 24
+    },
+    {
+      "id": "2",
+      "name": "Semih Can Taş-ANT",
+      "type": "Direkt Başvuru",
+      "seedPower": 25
+    },
+    {
+      "id": "7",
+      "name": "Kağan Şallı-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 26
+    },
+    {
+      "id": "18",
+      "name": "Doğuhan Sevinç-BUR",
+      "type": "Direkt Başvuru",
+      "seedPower": 27
+    },
+    {
+      "id": "40",
+      "name": "İrem Kuzgun-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 28
+    },
+    {
+      "id": "42",
+      "name": "Ahmet Meydanlioglu-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 29
+    },
+    {
+      "id": "14",
+      "name": "Anıl Kocadoğru-BUR",
+      "type": "Direkt Başvuru",
+      "seedPower": 30
+    },
+    {
+      "id": "44",
+      "name": "Maral Agh-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 31
+    },
+    {
+      "id": "9",
+      "name": "Burak Bozoklu-ANK",
+      "type": "Direkt Başvuru",
+      "seedPower": 32
+    },
+    {
+      "id": "39",
+      "name": "Özlem Tanıska-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 33
+    },
+    {
+      "id": "24",
+      "name": "Ferhat Kayrak-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 34
+    },
+    {
+      "id": "28",
+      "name": "Figen Kösebağ-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 35
+    },
+    {
+      "id": "51",
+      "name": "Serhan Özkebapci-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 36
+    },
+    {
+      "id": "55",
+      "name": "Serkan Gürsoy-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 37
+    },
+    {
+      "id": "20",
+      "name": "Esma Subaşı-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 38
+    },
+    {
+      "id": "43",
+      "name": "Selçuk Yazıcı-EGE",
+      "type": "Direkt Başvuru",
+      "seedPower": 39
+    },
+    {
+      "id": "80",
+      "name": "Sinan Akdoğan-İST",
+      "type": "Direkt Başvuru",
+      "seedPower": 40
+    },
+    {
+      "id": "38",
+      "name": "Sezer Çoban-BUR",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 41
+    },
+    {
+      "id": "70",
+      "name": "Cem Koral-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 42
+    },
+    {
+      "id": "53",
+      "name": "Eren Köse-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 43
+    },
+    {
+      "id": "16",
+      "name": "Emre Özden-İST",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 44
+    },
+    {
+      "id": "13",
+      "name": "Cem Canik-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 45
+    },
+    {
+      "id": "33",
+      "name": "Oktay Sevinç-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 46
+    },
+    {
+      "id": "52",
+      "name": "Melih Özcan-İST",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 47
+    },
+    {
+      "id": "66",
+      "name": "Can çoban-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 48
+    },
+    {
+      "id": "45",
+      "name": "Kağan Oğuz-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 49
+    },
+    {
+      "id": "62",
+      "name": "Can Aksakal-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 50
+    },
+    {
+      "id": "19",
+      "name": "Meltem Ergüz-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 51
+    },
+    {
+      "id": "57",
+      "name": "Mervan Gerwen-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 52
+    },
+    {
+      "id": "93",
+      "name": "Ümit Yılmaz-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 53
+    },
+    {
+      "id": "81",
+      "name": "Serkan Kabal-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 54
+    },
+    {
+      "id": "117",
+      "name": "Ece Sarıtepe_ANT",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 55
+    },
+    {
+      "id": "26",
+      "name": "Samet Emren-BUR",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 56
+    },
+    {
+      "id": "69",
+      "name": "Ruşen Çelik-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 57
+    },
+    {
+      "id": "61",
+      "name": "Mürsel Yavuz-ANK",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 58
+    },
+    {
+      "id": "64",
+      "name": "Özlem Sallahoğlu-İST",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 59
+    },
+    {
+      "id": "102",
+      "name": "Eros Güven-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 60
+    },
+    {
+      "id": "63",
+      "name": "Uzay Kadakoğlu-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 61
+    },
+    {
+      "id": "59",
+      "name": "Taylan Tayfur-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 62
+    },
+    {
+      "id": "92",
+      "name": "Şükran Apaydın-İST",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 63
+    },
+    {
+      "id": "74",
+      "name": "Cihan Kayhan-EGE",
+      "type": "Ön Eleme Galibi",
+      "seedPower": 64
+    }
+  ]
+}

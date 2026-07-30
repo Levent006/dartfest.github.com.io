@@ -41,20 +41,30 @@
 
   .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px;}
   .card h2{font-size:1.05rem;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px;}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;}
+  .field{display:flex;flex-direction:column;gap:5px;min-width:140px;}
+  .field label{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);}
+  select{background:var(--surface-2);border:1px solid var(--line);color:var(--cream);padding:9px 11px;border-radius:6px;font-size:.92rem;font-family:inherit;}
+  select:focus{outline:2px solid var(--red);outline-offset:1px;}
 
   table{width:100%;border-collapse:collapse;font-size:.88rem;}
   th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;}
   th{color:var(--gold);font-size:.72rem;text-transform:uppercase;font-weight:700;}
   .num{font-family:var(--mono);}
 
-  .bracket{display:flex;gap:34px;overflow-x:auto;padding-bottom:20px;}
-  .round-col{display:flex;flex-direction:column;justify-content:space-around;min-width:260px;gap:14px;}
-  .round-col h4{font-size:.72rem;color:var(--gold);text-transform:uppercase;text-align:center;letter-spacing:.06em;margin-bottom:8px;}
-  
-  .bmatch{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:.8rem;}
-  .bmatch .bp{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;border-radius:4px;margin-bottom:2px;}
+  .bracket{display:flex;gap:40px;overflow-x:auto;overflow-y:auto;padding:20px 24px 30px;align-items:flex-start;}
+  .round-wrap{display:flex;flex-direction:column;min-width:230px;flex:none;}
+  .round-wrap h4{font-size:.72rem;color:var(--gold);text-transform:uppercase;text-align:center;letter-spacing:.06em;margin:0 0 10px;}
+  .round-col{display:flex;flex-direction:column;justify-content:space-around;position:relative;}
+
+  .bmatch{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:.8rem;position:relative;box-sizing:border-box;height:64px;display:flex;flex-direction:column;justify-content:center;gap:4px;}
+  .bmatch .bp{display:flex;justify-content:space-between;align-items:center;padding:0 8px;border-radius:4px;height:22px;overflow:hidden;}
+  .bmatch .bp span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1;}
   .bmatch .bp.winner{color:var(--green);font-weight:700;background:rgba(31,122,77,.12);}
-  .bmatch .bp .score-badge{font-family:var(--mono);font-weight:700;background:var(--surface);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center;}
+  .bmatch .bp .score-badge{font-family:var(--mono);font-weight:700;background:var(--surface);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center;flex:none;margin-left:4px;}
+  .bconn-out{position:absolute;top:50%;right:-20px;width:20px;height:0;border-top:2px solid var(--gold);opacity:.65;pointer-events:none;}
+  .bconn-v{position:absolute;left:-20px;width:0;top:50%;border-left:2px solid var(--gold);opacity:.65;pointer-events:none;transform:translateY(-50%);}
+  .bconn-h{position:absolute;left:-20px;top:50%;width:20px;height:0;border-top:2px solid var(--gold);opacity:.65;pointer-events:none;}
 
   .grid-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
   .group-card{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
@@ -108,10 +118,18 @@
   <!-- ================= BOARD - MAÇ SAATİ SEKME ALANI ================= -->
   <section class="panel" data-panel="hakem">
     <div class="card">
-      <h2>Canlı Board Dağılımı ve Maç Saatleri</h2>
-      <div id="refereeContainer">
-        <div class="note">Maç verileri bekleniyor...</div>
+      <div class="row">
+        <div class="field">
+          <label>Görünüm Modu</label>
+          <select id="refereeViewMode" onchange="renderRefereeLive()">
+            <option value="board">Board Sırasına Göre</option>
+            <option value="group">Gruba Göre</option>
+          </select>
+        </div>
       </div>
+    </div>
+    <div id="refereeContainer">
+      <div class="note">Maç verileri bekleniyor...</div>
     </div>
   </section>
 </main>
@@ -235,15 +253,28 @@ function renderMain64(){
     container.innerHTML = '<div class="note">Son 64 ana tablosu henüz oluşturulmadı veya tetiklenmedi.</div>'; 
     return; 
   }
+
+  const MATCH_H = 64;   // .bmatch sabit yüksekliği (px)
+  const MIN_GAP = 12;   // ilk tur maçları arası minimum boşluk
+  const rounds = state.main64Bracket.rounds;
+  const round0Count = rounds[0].length;
+  const totalHeight = round0Count * MATCH_H + (round0Count + 1) * MIN_GAP;
+
   let html = '';
-  state.main64Bracket.rounds.forEach((round, ri)=>{
+  rounds.forEach((round, ri)=>{
     let label = round.length===1 ? 'Final' : round.length===2 ? 'Yarı Final' : round.length===4 ? 'Çeyrek Final' : `Son ${round.length*2}`;
-    html += `<div class="round-col"><h4>${label}</h4>`;
+    const prevCount = ri>0 ? rounds[ri-1].length : 0;
+    const slotHeight = ri>0 ? totalHeight / prevCount : 0;
+    const isLast = ri === rounds.length - 1;
+    html += `<div class="round-wrap"><h4>${label}</h4><div class="round-col" style="height:${totalHeight}px">`;
     round.forEach((m)=>{
-      let s1 = m.s1 !== '' ? m.s1 : '-';
-      let s2 = m.s2 !== '' ? m.s2 : '-';
+      let s1 = m.s1 !== '' && m.s1 != null ? m.s1 : '-';
+      let s2 = m.s2 !== '' && m.s2 != null ? m.s2 : '-';
+      const connV = ri>0 ? `<div class="bconn-v" style="height:${slotHeight}px"></div><div class="bconn-h"></div>` : '';
+      const connOut = !isLast ? `<div class="bconn-out"></div>` : '';
       html += `
         <div class="bmatch">
+          ${connV}${connOut}
           <div class="bp ${m.winner && m.p1 && m.winner.id===m.p1.id ? 'winner' : ''}">
             <span>${m.p1 ? escapeHtml(m.p1.name) : 'BYE'}</span>
             <span class="score-badge">${s1}</span>
@@ -254,7 +285,7 @@ function renderMain64(){
           </div>
         </div>`;
     });
-    html += `</div>`;
+    html += `</div></div>`;
   });
   container.innerHTML = html;
 }
@@ -266,21 +297,44 @@ function renderRefereeLive(){
     return; 
   }
   container.innerHTML = '';
-  let bMap = {}; 
-  state.matches.flat().forEach(m=> { bMap[m.board] = bMap[m.board] || []; bMap[m.board].push(m); });
   
-  Object.keys(bMap).forEach(b=>{
-    container.innerHTML += `
-      <div class="referee-sheet">
-        <h4>Board ${b}</h4>
-        <table>
-          <thead><tr><th>Saat</th><th>P1</th><th>P2</th><th>Skor Durumu</th></tr></thead>
-          <tbody>
-            ${bMap[b].map(m=>`<tr><td>${m.timeString}</td><td>${escapeHtml(playerName(m.p1))}</td><td>${escapeHtml(playerName(m.p2))}</td><td><b>${computeMatch(m).w1} - ${computeMatch(m).w2}</b></td></tr>`).join('')}
-          </tbody>
-        </table>
-      </div>`;
-  });
+  let mode = document.getElementById('refereeViewMode')?.value || 'board';
+
+  if (mode === 'board') {
+    let bMap = {}; 
+    state.matches.flat().forEach(m => { 
+      bMap[m.board] = bMap[m.board] || []; 
+      bMap[m.board].push(m); 
+    });
+    
+    Object.keys(bMap).sort((a,b) => parseInt(a) - parseInt(b)).forEach(b => {
+      let sortedMatches = bMap[b].sort((a,b) => a.timeString.localeCompare(b.timeString));
+      container.innerHTML += `
+        <div class="referee-sheet">
+          <h4>Board ${b}</h4>
+          <table>
+            <thead><tr><th>Saat</th><th>P1</th><th>P2</th><th>Skor Durumu</th></tr></thead>
+            <tbody>
+              ${sortedMatches.map(m => `<tr><td>${m.timeString}</td><td>${escapeHtml(playerName(m.p1))}</td><td>${escapeHtml(playerName(m.p2))}</td><td><b>${computeMatch(m).w1} - ${computeMatch(m).w2}</b></td></tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`;
+    });
+  } else if (mode === 'group') {
+    state.matches.forEach((gMatches, gi) => {
+      let sortedMatches = [...gMatches].sort((a,b) => a.timeString.localeCompare(b.timeString));
+      container.innerHTML += `
+        <div class="referee-sheet">
+          <h4>GRUP ${gi + 1}</h4>
+          <table>
+            <thead><tr><th>Saat</th><th>Board</th><th>P1</th><th>P2</th><th>Skor Durumu</th></tr></thead>
+            <tbody>
+              ${sortedMatches.map(m => `<tr><td>${m.timeString}</td><td>Board ${m.board}</td><td>${escapeHtml(playerName(m.p1))}</td><td>${escapeHtml(playerName(m.p2))}</td><td><b>${computeMatch(m).w1} - ${computeMatch(m).w2}</b></td></tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`;
+    });
+  }
 }
 
 function render(){
